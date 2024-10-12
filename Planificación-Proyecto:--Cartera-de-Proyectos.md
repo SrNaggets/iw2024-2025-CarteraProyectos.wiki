@@ -1,5 +1,5 @@
-a) Plan de proyecto
-b) An´alisis de requisitos
-c) Dise˜no y construcci´on
-d) Pruebas
-e) Despliegue y operaciones
+1. ###  Plan de proyecto
+1. ###  Análisis de requisitos
+1. ###  Diseño y construcción
+1. ###  Pruebas
+1. ###  Despliegue y operaciones
