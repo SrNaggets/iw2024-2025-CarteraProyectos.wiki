@@ -2,23 +2,23 @@
 
 * #### Integrantes
 
-Mario Martínez Domínguez
-Rafael Becerra Villalobos
-Diego Atalaya Ramírez
+  Mario Martínez Domínguez  
+  Rafael Becerra Villalobos  
+  Diego Atalaya Ramírez
 
 * #### Roles
 
-Mario  -> Product Owner y Scrum Master
-Rafael -> Equipo Scrum
-Diego  -> Equipo Scrum
+  Mario  -> Product Owner y Scrum Master  
+  Rafael -> Equipo Scrum  
+  Diego  -> Equipo Scrum
 
 * #### Reuniones
 
-1 a la semana durante el horario de prácticas, otra en el fin de semana si es necesario.
+  1 a la semana durante el horario de prácticas, otra en el fin de semana si es necesario.
 
 * #### Cuándo algo está hecho
 
-Algo está hecho cuando después de ser revisado se pone ese issue en la categoria Done en el Board del proyecto
+  Algo está hecho cuando después de ser revisado se pone ese issue en la categoria Done en el Board del proyecto
 
 * #### Roadmap
 
