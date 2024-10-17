@@ -24,13 +24,13 @@
 
   Hemos dividido el desarrollo del proyecto en 7 hitos: 
 
-* Hito 1: Investigación del enunciado, investigación de IntellIJ, Github y Mave, junto con el analisis y diseño.
-* Hito 2: Implementación de proceso de autenticac
-* Hito 3:
-* Hito 4:
-* Hito 5:
-* Hito 6:
-* Hito 7:
+* Hito 1: Investigación del enunciado, investigación de IntellIJ, Github y Mave, junto con el analisis y diseño. 
+* Hito 2: Implementación de mecanismo de autenticación. 
+* Hito 3: Implementación de formulario de solicitudes. 
+* Hito 4: Portal visualización estado solicitudes.
+* Hito 5: Vicerrector y OTP. 
+* Hito 6: Editar estado de los proyectos. 
+* Hito 7: Evaluación y Despliegue. 
 
 
 2. ###  Análisis de requisitos
