@@ -1,5 +1,3 @@
-1. ###  Plan de proyecto
-
 * #### Integrantes
 
   Mario Martínez Domínguez  
