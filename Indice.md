@@ -2,5 +2,5 @@
 ### 2 ) Analisis de requisitos
 ### 3 ) Diseño
 ### 4 ) Construcción
-### 5 ) Evaluación
+### 5 ) Pruebas
 ### 6 ) Despliegue
