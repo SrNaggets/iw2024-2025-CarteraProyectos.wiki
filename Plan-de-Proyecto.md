@@ -6,9 +6,9 @@
 
 * #### Roles
 
-  Mario  -> Product Owner y Scrum Master  
-  Rafael -> Equipo Scrum  
-  Diego  -> Equipo Scrum
+  Mario  -> Product Owner, Scrum Master, analista, arquitecto software y programador en menor grado.  
+  Rafael -> Equipo Scrum, programador y tester.  
+  Diego  -> Equipo Scrum, programador, diseñador de interfaz de usuario y administrador de sistemas.
 
 * #### Reuniones
 
@@ -16,7 +16,9 @@
 
 * #### Cuándo algo está hecho
 
-  Algo está hecho cuando después de ser revisado se pone ese issue en la categoria Done en el Board del proyecto
+  Algo está hecho cuando cumple los siguientes apartados:  
+  - Después de ser revisado se pone ese issue en la categoria Done en el Board del hito que corresponde. 
+  - Ha sido revisado por el Product Owner para comprobar que cumple los requisitos asignados a ese issue.
 
 * #### Roadmap
 
@@ -25,8 +27,8 @@
 * Hito 1: Investigación del enunciado, investigación de IntellIJ, Github y Mave, junto con el analisis y diseño. 
 * Hito 2: Implementación de mecanismo de autenticación. 
 * Hito 3: Implementación de formulario de solicitudes. 
-* Hito 4: Portal visualización estado solicitudes.
-* Hito 5: Vicerrector y OTP. 
-* Hito 6: Editar estado de los proyectos. 
+* Hito 4: Crear un portal para la visualización del estado de las solicitudes.
+* Hito 5: Implementar las funciones del Vicerrector y OTP. 
+* Hito 6: Crear sistema de edición del estado de los proyectos. 
 * Hito 7: Evaluación y Despliegue. 
 
