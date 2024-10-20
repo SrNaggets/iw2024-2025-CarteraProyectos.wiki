@@ -6,9 +6,9 @@
 
 * #### Roles
 
-  Mario  -> Product Owner, Scrum Master, analista, arquitecto software y programador en menor grado.  
-  Rafael -> Equipo Scrum, programador y tester.  
-  Diego  -> Equipo Scrum, programador, diseñador de interfaz de usuario y administrador de sistemas.
+  Mario  -> Product Owner, Scrum Master, analista, arquitecto software y administrador de sistemas.  
+  Rafael -> Equipo Scrum, programador back-end y tester.  
+  Diego  -> Equipo Scrum, programador front-end, diseñador de interfaz de usuario.
 
 * #### Reuniones
 
