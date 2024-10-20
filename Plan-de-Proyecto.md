@@ -32,8 +32,3 @@
 * Hito 6: Editar estado de los proyectos. 
 * Hito 7: Evaluación y Despliegue. 
 
-
-2. ###  Análisis de requisitos
-3. ###  Diseño y construcción
-4. ###  Pruebas
-5. ###  Despliegue y operaciones
