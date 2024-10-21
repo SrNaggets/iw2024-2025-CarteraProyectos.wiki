@@ -40,7 +40,8 @@ gestionar el grado de avance de los proyectos
 * Eliminar solicitud (Promotor). 
 * Agregar prioridad (CIO). 
 * Agregar evaluación (CIO). 
-* Agregar idoniedad técnica (OTP). 
+* Agregar idoniedad técnica (OTP).
+* Enviar notificación avance proyecto.  
 * Modificar recursos del proyecto. 
 * Mostrar cartera de proyectos. 
 * Mostrar proyecto especifico. 
