@@ -57,6 +57,25 @@ gestionar el grado de avance de los proyectos
 
 ### 3.4 De Información
 ### 3.5 No funcionales
+
+* Rendimiento: El tiempo de respuesta no debe superar los 2 segundos para cargar la lista de proyectos o solicitudes en condiciones normales de operación. 
+* Escalabilidad: El sistema debe ser capaz de soportar múltiples usuarios simultáneamente, sin degradar el rendimiento, dado que varios interesados, evaluadores y administradores accederán al sistema a la vez.
+* Seguridad: El sistema debe incluir autenticación y autorización de usuarios para que cada rol pueda acceder solo a sus respectivas funciones.
+* Compatibilidad: El sistema debe ser accesible desde navegadores web modernos y dispositivos móviles.
+* Usabilidad: La web debe ser sencilla de usar, intuitiva y de fácil aprendizaje para garantizar una experiencia cómoda a los usuarios.
+* Accesibilidad: La web debe ser accesible para usuarios como capacidades limitadas.
+
 ## 4. Técnica captación requisitos usada
+
+Los requisitos se han captado gracias a la información aportada por el profesorado y las preguntas realizadas a este. 
+
 ## 5. Técnica definición requisitos usada
+
+Para definir los requisitos hemos usado distintas herramientas para tener distintos enfoques que puedan aportar varias formas de entender el sistema para facilitar su comprensión:
+
+* Lenguaje Natural, proporcionado aquí:
+* Casos de Uso, proporcionado aquí:
+* Historias de Usuario, proporcionado aquí:
+* UML, proporcionado aquí:
+
 ## 6. Técnica modelado requisitos usada
