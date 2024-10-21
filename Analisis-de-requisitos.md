@@ -90,8 +90,9 @@ Para definir los requisitos hemos usado distintas herramientas para tener distin
 * Lenguaje Natural.
 * Casos de Uso.
 * Historias de Usuario.
-* UML.
 
-El enlace a la definición de los requisitos usando estas herramientas está aqui: [Definición de Requisitos](https://docs.google.com/document/d/1qf073PGpIgK1t0B5ZDnO4pWFKJpqRqKY5qm5UK2fQ40/edit?usp=sharing)
+El enlace a la definición de los requisitos usando estas herramientas está aqui: [Definición de Requisitos](https://drive.google.com/file/d/147azp5bEAq6h1vQrJwXu-KWr9iFA7mX9/view?usp=sharing)
 
 ## 6. Técnica modelado requisitos usada
+
+Hemos usado la herramienta de modelado Draw.io para hacer el modelado usando UML.
