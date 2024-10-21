@@ -49,6 +49,13 @@ gestionar el grado de avance de los proyectos
 * Modificar estado proyecto a finalizado. 
 
 ### 3.2 Reglas de negocio
+
+* Un proyecto solo puede ser evaluado por el CIO y la OTP si ha sido previamente avalado por al menos un promotor. 
+* Un proyecto debe tener tanto una evaluación técnica por parte de la OTP como una evaluación estratégica por parte del CIO para pasar a la fase de priorización. 
+* El sistema debe permitir que las evaluaciones técnicas se basen en criterios predefinidos sobre calidad del producto, mantenibilidad, portabilidad y soporte​(Criterios-de-valoracion). 
+* El CIO debe priorizar los proyectos en función de la alineación estratégica con los objetivos institucionales y la disponibilidad de recursos​(Criterios-de-valoracion). 
+* Los interesados deben recibir notificaciones en tiempo real sobre cualquier cambio en el estado de sus proyectos o solicitudes. 
+
 ### 3.3 De Tecnología
 
 * Java 17/21 
@@ -56,14 +63,20 @@ gestionar el grado de avance de los proyectos
 *  Vaadin 24 
 
 ### 3.4 De Información
+
+* **Solicitudes**: Las solicitudes incluirán información como nombre del proyecto propuesto, descripción, fecha de presentación, estado actual (pendiente, avalada, rechazada), y los promotores que han dado el aval.
+* **Proyectos**: El sistema debe almacenar información de los proyectos como nombre, descripción, estado actual, recursos asignados (humanos y financieros), fechas de inicio y fin, y alineación con los objetivos estratégicos.
+* **Evaluaciones**: Las evaluaciones contendrán datos como el puntaje técnico otorgado por la OTP y el puntaje estratégico otorgado por el CIO, así como notas sobre riesgos, beneficios, e impacto​(Criterios-de-valoracion).
+* **Historial de estados**: El sistema mantendrá un registro completo del ciclo de vida de cada proyecto, desde su presentación como solicitud hasta su finalización, con fechas clave y cambios de estado.
+
 ### 3.5 No funcionales
 
-* Rendimiento: El tiempo de respuesta no debe superar los 2 segundos para cargar la lista de proyectos o solicitudes en condiciones normales de operación. 
-* Escalabilidad: El sistema debe ser capaz de soportar múltiples usuarios simultáneamente, sin degradar el rendimiento, dado que varios interesados, evaluadores y administradores accederán al sistema a la vez.
-* Seguridad: El sistema debe incluir autenticación y autorización de usuarios para que cada rol pueda acceder solo a sus respectivas funciones.
-* Compatibilidad: El sistema debe ser accesible desde navegadores web modernos y dispositivos móviles.
-* Usabilidad: La web debe ser sencilla de usar, intuitiva y de fácil aprendizaje para garantizar una experiencia cómoda a los usuarios.
-* Accesibilidad: La web debe ser accesible para usuarios como capacidades limitadas.
+* **Rendimiento**: El tiempo de respuesta no debe superar los 2 segundos para cargar la lista de proyectos o solicitudes en condiciones normales de operación. 
+* **Escalabilidad**: El sistema debe ser capaz de soportar múltiples usuarios simultáneamente, sin degradar el rendimiento, dado que varios interesados, evaluadores y administradores accederán al sistema a la vez.
+* **Seguridad**: El sistema debe incluir autenticación y autorización de usuarios para que cada rol pueda acceder solo a sus respectivas funciones.
+* **Compatibilidad**: El sistema debe ser accesible desde navegadores web modernos y dispositivos móviles.
+* **Usabilidad**: La web debe ser sencilla de usar, intuitiva y de fácil aprendizaje para garantizar una experiencia cómoda a los usuarios.
+* **Accesibilidad**: La web debe ser accesible para usuarios como capacidades limitadas.
 
 ## 4. Técnica captación requisitos usada
 
