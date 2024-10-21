@@ -33,6 +33,21 @@ gestionar el grado de avance de los proyectos
 
 ## 3. Requisitos 
 ### 3.1 Funcionales
+
+* Autenticar usuarios. 
+* Agregar solicitud. 
+* Agregar avalación (Promotor). 
+* Eliminar solicitud (Promotor). 
+* Agregar prioridad (CIO). 
+* Agregar evaluación (CIO). 
+* Agregar idoniedad técnica (OTP). 
+* Modificar recursos del proyecto. 
+* Mostrar cartera de proyectos. 
+* Mostrar proyecto especifico. 
+* Mostrar evaluaciones de proyecto. 
+* Mostrar historial de cambios en el proyecto. 
+* Modificar estado proyecto a finalizado. 
+
 ### 3.2 Reglas de negocio
 ### 3.3 De Tecnología
 
