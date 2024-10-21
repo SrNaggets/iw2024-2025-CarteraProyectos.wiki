@@ -86,9 +86,11 @@ Los requisitos se han captado gracias a la información aportada por el profesor
 
 Para definir los requisitos hemos usado distintas herramientas para tener distintos enfoques que puedan aportar varias formas de entender el sistema para facilitar su comprensión:
 
-* Lenguaje Natural, proporcionado aquí:
-* Casos de Uso, proporcionado aquí:
-* Historias de Usuario, proporcionado aquí:
-* UML, proporcionado aquí:
+* Lenguaje Natural.
+* Casos de Uso.
+* Historias de Usuario.
+* UML.
+
+El enlace a la definición de los requisitos usando estas herramientas está aqui: [Definición de Requisitos](https://docs.google.com/document/d/1qf073PGpIgK1t0B5ZDnO4pWFKJpqRqKY5qm5UK2fQ40/edit?usp=sharing)
 
 ## 6. Técnica modelado requisitos usada
