@@ -1,30 +1,33 @@
 ## 1.  Diseño de Alto nivel
 ### 1.1 Estilo Arquitectónico
 
-Para el sistema web de gestión de la cartera de proyectos TI de la Universidad de Cádiz, el modelo arquitectónico que hemos pensado que es el más adecuado es la Arquitectura en Capas. Ya que este modelo es ideal para aplicaciones empresariales, donde se necesita una clara separación entre la presentación, la lógica de negocio y la persistencia de datos, facilitando así el mantenimiento, la escalabilidad y la evolución del sistema. Además, esta estructura modular mejora la reutilización de código y permite realizar modificaciones en una capa sin afectar a las demás, lo que es ideal para gestionar múltiples actores y reglas de negocio complejas, como las evaluaciones de proyectos por parte de diferentes roles.   
+Para el sistema web de gestión de la cartera de proyectos TI de la Universidad de Cádiz, el modelo arquitectónico que hemos pensado que es el más adecuado es la **Arquitectura en Capas**. Ya que este modelo es ideal para aplicaciones empresariales, donde se necesita una clara separación entre la presentación, la lógica de negocio y la persistencia de datos, facilitando así el mantenimiento, la escalabilidad y la evolución del sistema. Además, esta estructura modular mejora la reutilización de código y permite realizar modificaciones en una capa sin afectar a las demás, lo que es ideal para gestionar múltiples actores y reglas de negocio complejas, como las evaluaciones de proyectos por parte de diferentes roles.   
 
 Las capas son: 
 
-* Capa de Presentación 
+* **Capa de Presentación** 
 La capa de presentación es la interfaz visual con la que los usuarios interactuarán a través de un navegador web. Usando Vaadin, esta capa se encargará de renderizar las vistas necesarias para que los interesados, el CIO, los promotores, y la OTP puedan interactuar con el sistema de manera intuitiva. Proporcionará:  
-- La lógica para mostrar el estado actual de los proyectos. 
-- El control de acciones como agregar solicitudes, evaluaciones y la visualización de proyectos. 
-- Delegará las acciones al back-end (capa de negocio). 
+> - La lógica para mostrar el estado actual de los proyectos. 
+> - El control de acciones como agregar solicitudes, evaluaciones y la visualización de proyectos. 
+> - Delegará las acciones al back-end (capa de negocio). 
 
-* Capa de Negocio
+* **Capa de Negocio**
 La capa de negocio manejará toda la lógica relacionada con las reglas del sistema y la ejecución de los casos de uso. Aquí, el Spring Framework jugará un papel clave al proporcionar los servicios que: 
-- Controlan la creación y evaluación de solicitudes. 
-- Determinan la viabilidad técnica y estratégica de los proyectos. 
-- Aseguran que los proyectos se prioricen según criterios predefinidos. 
-- Esta capa se comunicará con la capa de datos para recuperar o almacenar la información relacionada con los proyectos, y será independiente de la tecnología utilizada en la presentación, lo que permitirá la reutilización en diferentes tipos de interfaces. 
+> - Controlan la creación y evaluación de solicitudes. 
+> - Determinan la viabilidad técnica y estratégica de los proyectos. 
+> - Aseguran que los proyectos se prioricen según criterios predefinidos. 
+> - Esta capa se comunicará con la capa de datos para recuperar o almacenar la información relacionada con los proyectos, y será independiente de la tecnología utilizada en la presentación, lo que permitirá la reutilización en diferentes tipos de interfaces. 
 
-* Capa de Datos
+* **Capa de Datos**
 La capa de datos será responsable de interactuar con las bases de datos y otros sistemas de almacenamiento. En este proyecto, gestionará los usuarios, solicitudes, evaluaciones y proyectos. Utilizando APIs específicas (como JDBC para SQL), se encargará de: 
-- Consultar y almacenar la información de los proyectos. 
-- Transformar objetos del dominio en representaciones que puedan ser almacenadas en formato SQL. 
-- Esta capa garantizará que la información se mantenga consistente y accesible para las demás capas del sistema. 
+> - Consultar y almacenar la información de los proyectos. 
+> - Transformar objetos del dominio en representaciones que puedan ser almacenadas en formato SQL. 
+> - Esta capa garantizará que la información se mantenga consistente y accesible para las demás capas del sistema. 
 
 ### 1.2 Representación de la arquitectura
+
+***
+
 ## 2. Diseño de Bajo nivel
 ### 2.1 Historias de Usuario y Casos de uso
 ### 2.2 Diagrama de clases
