@@ -31,6 +31,8 @@ Para ello se utilizarán rúbricas parametrizables.
 idoneidad técnica y recursos (humanos y económicos) disponibles. También permitirá
 gestionar el grado de avance de los proyectos
 
+***
+
 ## 3. Requisitos 
 ### 3.1 Funcionales
 
@@ -78,6 +80,8 @@ gestionar el grado de avance de los proyectos
 * **Compatibilidad**: El sistema debe ser accesible desde navegadores web modernos y dispositivos móviles.
 * **Usabilidad**: La web debe ser sencilla de usar, intuitiva y de fácil aprendizaje para garantizar una experiencia cómoda a los usuarios.
 * **Accesibilidad**: La web debe ser accesible para usuarios como capacidades limitadas.
+
+***
 
 ## 4. Técnica captación requisitos usada
 
