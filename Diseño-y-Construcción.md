@@ -38,7 +38,14 @@ Para representar nuestra arquitectura software hemos usado la herramienta [Struc
 
 ## 2. Diseño de Bajo nivel
 ### 2.1 Historias de Usuario y Casos de uso
+
+La historias de usuario se pueden visualizar aquí:  [Historias de Usuario](https://drive.google.com/file/d/1mSS6Lc3jhB3mzA8oEmhBk1aEaAzQsJTU/view?usp=sharing)   
+Los casos de uso se puede visualizar aquí: [Casos de Uso](https://drive.google.com/file/d/147azp5bEAq6h1vQrJwXu-KWr9iFA7mX9/view?usp=sharing)
+
 ### 2.2 Diagrama de clases
+
+El diagrama de clases se puede consultar aquí: [Modelo de Clases](https://drive.google.com/file/d/1Qger2HoW92goefFdjNxo2i5Qxy8BNOFP/view?usp=sharing)
+
 ### 2.3 Diagramas de secuencia
 ### 2.4 Contrato de las operaciones
 ### 2.5 Modelo lógico de la base de datos
