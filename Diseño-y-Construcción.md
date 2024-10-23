@@ -27,6 +27,7 @@ La capa de datos será responsable de interactuar con las bases de datos y otros
 ### 1.2 Representación de la arquitectura
 
 Para representar nuestra arquitectura software hemos usado la herramienta [Structurizr](https://structurizr.com/)
+Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar tanta información parecida cuando los niveles inferiores como el 3 y el 4 se ven mejor en el diseño a bajo nivel.
 
 * Nivel 0 : [ System Context](https://drive.google.com/file/d/1GyU3wswhZEi3ybvA6iXO_DvnLy39tesL/view?usp=sharing)
 * Nivel 1 : [Contenedores](https://drive.google.com/file/d/1DD2woGriBUzrhFNN5R7MhGMB0jXIx8JL/view?usp=sharing)
@@ -48,6 +49,7 @@ El diagrama de clases se puede consultar aquí: [Modelo de Clases](https://drive
 ### 2.3 Diagramas de secuencia
 
 Para hacer los diagramas de secuencia hemos usado la herramienta [PlantText](https://www.planttext.com/)
+Hemos realizado solo los diagramas de alguno de los casos de uso mas significativos para no hacer de cada uno. 
 
 * Diagrama [Avalar_Rechazar_Solicitud](https://drive.google.com/file/d/1bNjKPvVXcuzMFE4qbBvQccpuuHCrPcZ8/view?usp=sharing)
 * Diagrama [Agregar_Solicitud](https://drive.google.com/file/d/1M4gb4_kc3nJ2m7mVQ3GGQFtqluK4dtU1/view?usp=sharing)
