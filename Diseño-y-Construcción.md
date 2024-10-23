@@ -26,7 +26,7 @@ La capa de datos será responsable de interactuar con las bases de datos y otros
 
 ### 1.2 Representación de la arquitectura
 
-Para representar nuestra arquitectura software hemos usado la herramienta [Structurizr](https://structurizr.com/)
+Para representar nuestra arquitectura software hemos usado la herramienta  [Structurizr](https://structurizr.com/). 
 Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar tanta información parecida cuando los niveles inferiores como el 3 y el 4 se ven mejor en el diseño a bajo nivel.
 
 * Nivel 0 : [ System Context](https://drive.google.com/file/d/1GyU3wswhZEi3ybvA6iXO_DvnLy39tesL/view?usp=sharing)
@@ -48,7 +48,7 @@ El diagrama de clases se puede consultar aquí: [Modelo de Clases](https://drive
 
 ### 2.3 Diagramas de secuencia
 
-Para hacer los diagramas de secuencia hemos usado la herramienta [PlantText](https://www.planttext.com/)
+Para hacer los diagramas de secuencia hemos usado la herramienta  [PlantText](https://www.planttext.com/). 
 Hemos realizado solo los diagramas de alguno de los casos de uso mas significativos para no hacer de cada uno. 
 
 * Diagrama [Avalar_Rechazar_Solicitud](https://drive.google.com/file/d/1bNjKPvVXcuzMFE4qbBvQccpuuHCrPcZ8/view?usp=sharing)
@@ -56,4 +56,7 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
 * Diagrama [Evaluar_Proyecto](https://drive.google.com/file/d/1foRth_Xl_TolZ3GOnBeF3xU3ENKfpets/view?usp=sharing)
 
 ### 2.4 Contrato de las operaciones
+
+Se ha realizado el contrato de las operaciones mas relevantes del sistemas: [Contratos](https://drive.google.com/file/d/1w9snHNTFLnUXJtbn_qjGegiBAoMSNlij/view?usp=sharing)
+
 ### 2.5 Modelo lógico de la base de datos
