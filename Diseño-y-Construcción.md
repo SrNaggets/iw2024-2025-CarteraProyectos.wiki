@@ -46,5 +46,12 @@ Los casos de uso se puede visualizar aquí: [Casos de Uso](https://drive.google.
 El diagrama de clases se puede consultar aquí: [Modelo de Clases](https://drive.google.com/file/d/1Qger2HoW92goefFdjNxo2i5Qxy8BNOFP/view?usp=sharing)
 
 ### 2.3 Diagramas de secuencia
+
+Para hacer los diagramas de secuencia hemos usado la herramienta [PlantText](https://www.planttext.com/)
+
+* Diagrama [Avalar_Rechazar_Solicitud](https://drive.google.com/file/d/1bNjKPvVXcuzMFE4qbBvQccpuuHCrPcZ8/view?usp=sharing)
+* Diagrama [Agregar_Solicitud](https://drive.google.com/file/d/1M4gb4_kc3nJ2m7mVQ3GGQFtqluK4dtU1/view?usp=sharing)
+* Diagrama [Evaluar_Proyecto](https://drive.google.com/file/d/1foRth_Xl_TolZ3GOnBeF3xU3ENKfpets/view?usp=sharing)
+
 ### 2.4 Contrato de las operaciones
 ### 2.5 Modelo lógico de la base de datos
