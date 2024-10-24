@@ -61,3 +61,68 @@ Se ha realizado el contrato de las operaciones mas relevantes del sistemas: [Con
 
 ### 2.5 Modelo lógico de la base de datos
 Para la base de datos, vamos a usar una BD relacional. En nuestro caso haremos uso de mySQL, pues el problema planteado puede resumirse básicamente en realizar un programa de gestión administrativa, cosa que, para obtener una mayor claridad y orden de los datos, será mejor el uso de un modelo relacional
+
+***
+
+## 3. Componentes de Acción (Servicios)
+
+Los servicios identificados una vez revisados los casos de uso, separado responsabilidades, identificado responsabilidades transversales como las notificaciones y evaluado los cambios de estado de las entidades como las solicitudes y los proyectos, son:
+
+### 3.1 Servicio de Gestión de Solicitudes 
+* Casos de uso relacionados:
+   * Agregar Solicitud: Crear nuevas solicitudes de proyectos.
+   * Eliminar Solicitud: Permitir que un promotor elimine una solicitud que no cumple con los criterios.
+   * Agregar Avalación (Promotor): Registrar el aval o rechazo de un promotor a una solicitud.
+   * Modificar Estado del Proyecto a Finalizado: Cambiar el estado de un proyecto a "Finalizado".
+* Responsabilidades:
+   * Crear, validar y almacenar solicitudes de proyectos TI.
+   * Eliminar solicitudes que no cumplen con los criterios.
+   * Actualizar el estado de las solicitudes (pendiente, aprobada, finalizada).
+   * Registrar el aval o rechazo de los promotores. 
+### 3.2 Servicio de Notificaciones
+* Casos de uso relacionados:
+   * Enviar Notificación de Avance de Proyecto: Enviar notificaciones automáticas a los usuarios cuando haya un cambio en el estado de la solicitud o el proyecto.
+   * Modificar Estado del Proyecto a Finalizado: Notificar al interesado cuando el CIO marca un proyecto como finalizado.
+* Responsabilidades:
+   * Detectar cambios en el estado de las solicitudes y proyectos.
+   * Enviar notificaciones a los usuarios involucrados (interesados, promotores, CIO, OTP) sobre cambios importantes en el sistema.
+### 3.3 Servicio de Evaluación Técnica (OTP)
+* Casos de uso relacionados:
+   * Agregar Idoneidad Técnica (OTP): Permitir a los miembros de la OTP evaluar la viabilidad técnica de los proyectos y registrar sus evaluaciones.
+   * Mostrar Evaluaciones de Proyecto: Mostrar las evaluaciones técnicas registradas para los proyectos.
+* Responsabilidades:
+   * Registrar y gestionar las evaluaciones técnicas de los proyectos.
+   * Verificar y almacenar la viabilidad técnica de los proyectos propuestos.
+### 3.4 Servicio de Evaluación Estratégica (CIO)
+* Casos de uso relacionados:
+   * Agregar Evaluación (CIO): Registrar la evaluación del CIO sobre la alineación estratégica de los proyectos con los objetivos de la universidad.
+   * Mostrar Evaluaciones de Proyecto: Mostrar las evaluaciones estratégicas realizadas por el CIO.
+* Responsabilidades:
+   * Registrar la evaluación estratégica y el alineamiento con los objetivos de la universidad.
+   * Mostrar las evaluaciones estratégicas a los usuarios autorizados.
+### 3.5 Servicio de Priorización de Proyectos (CIO)
+* Casos de uso relacionados:
+   * Agregar Prioridad (CIO): Establecer la prioridad de los proyectos en función de los recursos, evaluación técnica y alineación estratégica.
+* Responsabilidades:
+   * Asignar prioridades a los proyectos con base en su evaluación técnica y estratégica.
+   * Gestionar la lista de prioridades de proyectos para facilitar la toma de decisiones sobre cuáles proyectos ejecutar primero.
+### 3.6 Servicio de Gestión de Proyectos
+* Casos de uso relacionados:
+   * Mostrar Cartera de Proyectos: Mostrar el estado general de todos los proyectos en la cartera.
+   * Mostrar Proyecto Específico: Mostrar los detalles de un proyecto específico.
+   * Modificar Recursos del Proyecto: Permitir al CIO modificar los recursos asignados (humanos o financieros) a un proyecto.
+   * Mostrar Historial de Cambios en Proyecto: Mostrar el historial de cambios realizados en un proyecto.
+* Responsabilidades:
+   * Gestionar el estado de los proyectos en la cartera.
+   * Mostrar los detalles específicos de cada proyecto.
+   * Permitir al CIO ajustar los recursos asignados a cada proyecto.
+   * Registrar y mostrar el historial de cambios en cada proyecto para trazabilidad.
+### 3.7 Servicio de Autenticación y Control de Acceso
+* Casos de uso relacionados:
+   * Autenticar Usuarios: Autenticar a los usuarios antes de que accedan a las funcionalidades del sistema.
+* Responsabilidades:
+   * Validar las credenciales de los usuarios.
+   * Gestionar el control de acceso en función de los roles de los usuarios (Interesado, Promotor, CIO, OTP).
+
+## 4. Diseño de las Reglas de Negocio
+## 5. Procesos de Negocio
