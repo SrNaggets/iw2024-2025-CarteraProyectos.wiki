@@ -15,7 +15,7 @@ Proporcionar un front-office para los interesados donde:
 encargarán de avalar las propuestas presentadas. 
 * La aplicación, además de permitir presentar las propuestas, notificará los cambios de
 estado tanto de la solicitud y, en su caso, de los proyectos admitidos. 
-* Además, cualquier usuario acceder a una web con información sobre el estado actual de la
+* Además, cualquier usuario podrá acceder a una web con información sobre el estado actual de la
 cartera y el estado de todos los proyectos registrados.
 
 Proporcionar un back-office para el CIO y la OTP: 
