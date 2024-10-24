@@ -36,21 +36,34 @@ gestionar el grado de avance de los proyectos
 ## 3. Requisitos 
 ### 3.1 Funcionales
 
-* Autenticar usuarios. 
-* Agregar solicitud. 
-* Agregar avalación (Promotor). 
-* Eliminar solicitud (Promotor). 
-* Agregar prioridad (CIO). 
-* Agregar evaluación (CIO). 
-* Agregar idoniedad técnica (OTP).
-* Enviar notificación avance proyecto.  
-* Modificar recursos del proyecto. 
-* Mostrar cartera de proyectos. 
-* Mostrar proyecto especifico. 
-* Mostrar evaluaciones de proyecto. 
-* Mostrar historial de cambios en el proyecto. 
-* Modificar estado proyecto a finalizado. 
-
+* Agregar solicitud 
+   - Permitir a los interesados solicitar proyectos TI para gestionar eficientemente la cartera de proyectos de la universidad.
+* Agregar avalación (Promotor) 
+   - Garantizar que los proyectos propuestos cumplen con los requisitos iniciales antes de ser evaluados por el CIO y la OTP.
+* Eliminar solicitud (Promotor) 
+   - Filtrar proyectos que no cumplan con los criterios básicos antes de continuar con su evaluación técnica y estratégica.
+* Enviar notificación avance proyecto 
+   - Mantener a los interesados informados sobre el estado de sus solicitudes y fomentar la transparencia en el proceso de gestión de proyectos.
+* Agregar Idoneidad Técnica (OTP) 
+   - Asegurar que los proyectos propuestos son viables desde el punto de vista técnico.
+* Agregar evaluación (CIO) 
+   - Evaluar la alineación de los proyectos con los objetivos estratégicos de la universidad.
+* Agregar prioridad (CIO) 
+   - Establecer un orden de ejecución para los proyectos basándose en su alineación estratégica, idoneidad técnica, y recursos disponibles.
+* Mostrar cartera de proyectos 
+   - Ofrecer acceso a los usuarios para visualizar el estado global de los proyectos y la cartera de proyectos.
+* Mostrar proyecto específico 
+   - Permitir a los interesados y evaluadores ver el estado detallado de un proyecto en particular.
+* Modificar recursos del proyecto 
+   - Distribuir recursos humanos y económicos a los proyectos según las prioridades y disponibilidad.
+* Autenticar usuarios 
+   - Definir y controlar el acceso de usuarios al sistema según sus roles (interesados, promotores, evaluadores, CIO).
+* Modificar estado proyecto a finalizado 
+   - Registrar y almacenar los proyectos finalizados para su consulta histórica y seguimiento posterior.
+* Mostrar Historial de Cambios en Proyecto 
+   - Mantener un registro de todas las modificaciones realizadas en los proyectos para asegurar la trazabilidad y responsabilidad.
+* Mostrar Evaluaciones de Proyecto 
+   - Permitir la revisión de las evaluaciones técnicas y estratégicas realizadas sobre un proyecto por la OTP y el CIO.
 ### 3.2 Reglas de negocio
 
 * Un proyecto solo puede ser evaluado por el CIO y la OTP si ha sido previamente avalado por al menos un promotor. 
