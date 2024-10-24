@@ -126,3 +126,13 @@ Los servicios identificados una vez revisados los casos de uso, separado respons
 
 ## 4. Diseño de las Reglas de Negocio
 ## 5. Procesos de Negocio
+
+Para modelar los procesos de negocio hemos usado la herramienta de [Camunda Modeler](https://camunda.com/download/modeler/). Hemos realizado los siguientes diagramas BPMN para representar estos procesos: 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
