@@ -29,10 +29,23 @@ La capa de datos será responsable de interactuar con las bases de datos y otros
 Para representar nuestra arquitectura software hemos usado la herramienta  [Structurizr](https://structurizr.com/). 
 Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar tanta información parecida cuando los niveles inferiores como el 3 y el 4 se ven mejor en el diseño a bajo nivel.
 
-* Nivel 0 : [ System Context](https://drive.google.com/file/d/1GyU3wswhZEi3ybvA6iXO_DvnLy39tesL/view?usp=sharing)
-* Nivel 1 : [Contenedores](https://drive.google.com/file/d/1DD2woGriBUzrhFNN5R7MhGMB0jXIx8JL/view?usp=sharing)
-* Nivel 2 Front-Office : [ Component](https://drive.google.com/file/d/1qtZs8BB6ULUaIFI4yMD4ipPhP8GR3HdX/view?usp=sharing)
-* Nivel 2 Back-Office : [Component](https://drive.google.com/file/d/1dMWpAfbIDEZ3bfhwz-MaCTXLUAzNprIv/view?usp=sharing)
+* Nivel 0 : Diagrama de Contexto 
+
+<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/C4%20-%20Nivel%200.png" width="400" /> 
+
+
+* Nivel 2 : Diagrama de Contenedores 
+
+<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/C4-%20Nivel%202.png" width="800" />
+
+* Nivel 3 : Componentes Front-End 
+
+<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/C4%20-%20Nivel%203%20Front-End.png" width="500" />
+
+
+* Nivel 3 : Componentes Back-End (Servicios)
+
+<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/C4%20-%20Nivel%203%20Back%20-%20End.png" width="600" />
 
 ***
 
