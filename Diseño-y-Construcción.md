@@ -82,41 +82,35 @@ Los servicios identificados una vez revisados los casos de uso, separado respons
 ### 3.2 Servicio de Notificaciones
 * Casos de uso relacionados:
    * Enviar Notificación de Avance de Proyecto: Enviar notificaciones automáticas a los usuarios cuando haya un cambio en el estado de la solicitud o el proyecto.
-   * Modificar Estado del Proyecto a Finalizado: Notificar al interesado cuando el CIO marca un proyecto como finalizado.
+   * Modificar Estado de Solicitud / Proyecto :Modificar el estado actual de una solicitud o un proyecto.
 * Responsabilidades:
    * Detectar cambios en el estado de las solicitudes y proyectos.
-   * Enviar notificaciones a los usuarios involucrados (interesados, promotores, CIO, OTP) sobre cambios importantes en el sistema.
+   * Enviar notificaciones a los solicitantes sobre cambios importantes sobre sus solicitudes o proyectos.
 ### 3.3 Servicio de Evaluación Técnica (OTP)
 * Casos de uso relacionados:
-   * Agregar Idoneidad Técnica (OTP): Permitir a los miembros de la OTP evaluar la viabilidad técnica de los proyectos y registrar sus evaluaciones.
-   * Mostrar Evaluaciones de Proyecto: Mostrar las evaluaciones técnicas registradas para los proyectos.
+   * Agregar Idoneidad Técnica (OTP): Permitir a los miembros de la OTP evaluar la viabilidad técnica de las solicitudes.
 * Responsabilidades:
    * Registrar y gestionar las evaluaciones técnicas de los proyectos.
-   * Verificar y almacenar la viabilidad técnica de los proyectos propuestos.
 ### 3.4 Servicio de Evaluación Estratégica (CIO)
 * Casos de uso relacionados:
-   * Agregar Evaluación (CIO): Registrar la evaluación del CIO sobre la alineación estratégica de los proyectos con los objetivos de la universidad.
-   * Mostrar Evaluaciones de Proyecto: Mostrar las evaluaciones estratégicas realizadas por el CIO.
+   * Agregar Evaluación (CIO): Registrar la evaluación del CIO sobre la alineación estratégica de las solicitudes con los objetivos de la universidad.
 * Responsabilidades:
    * Registrar la evaluación estratégica y el alineamiento con los objetivos de la universidad.
-   * Mostrar las evaluaciones estratégicas a los usuarios autorizados.
 ### 3.5 Servicio de Priorización de Proyectos (CIO)
 * Casos de uso relacionados:
-   * Agregar Prioridad (CIO): Establecer la prioridad de los proyectos en función de los recursos, evaluación técnica y alineación estratégica.
+   * Agregar Prioridad (CIO): Establecer la prioridad de las solicitudes en función de los recursos, evaluación técnica y alineación estratégica.
 * Responsabilidades:
    * Asignar prioridades a los proyectos con base en su evaluación técnica y estratégica.
    * Gestionar la lista de prioridades de proyectos para facilitar la toma de decisiones sobre cuáles proyectos ejecutar primero.
 ### 3.6 Servicio de Gestión de Proyectos
 * Casos de uso relacionados:
    * Mostrar Cartera de Proyectos: Mostrar el estado general de todos los proyectos en la cartera.
-   * Mostrar Proyecto Específico: Mostrar los detalles de un proyecto específico.
+   * Mostrar Solicitudes y Proyectos registrados: Permitir a los usuarios ver el estado de todas las solicitudes y proyectos.
    * Modificar Recursos del Proyecto: Permitir al CIO modificar los recursos asignados (humanos o financieros) a un proyecto.
-   * Mostrar Historial de Cambios en Proyecto: Mostrar el historial de cambios realizados en un proyecto.
 * Responsabilidades:
    * Gestionar el estado de los proyectos en la cartera.
-   * Mostrar los detalles específicos de cada proyecto.
+   * Mostrar los detalles de las solicitudes y proyectos.
    * Permitir al CIO ajustar los recursos asignados a cada proyecto.
-   * Registrar y mostrar el historial de cambios en cada proyecto para trazabilidad.
 ### 3.7 Servicio de Autenticación y Control de Acceso
 * Casos de uso relacionados:
    * Autenticar Usuarios: Autenticar a los usuarios antes de que accedan a las funcionalidades del sistema.
