@@ -37,33 +37,31 @@ gestionar el grado de avance de los proyectos
 ### 3.1 Funcionales
 
 * Agregar solicitud 
-   - Permitir a los interesados solicitar proyectos TI para gestionar eficientemente la cartera de proyectos de la universidad.
+   - Permitir a los usuarios solicitar proyectos TI.
 * Agregar avalación (Promotor) 
-   - Garantizar que los proyectos propuestos cumplen con los requisitos iniciales antes de ser evaluados por el CIO y la OTP.
+   - Garantizar que los proyectos propuestos cumplen con los requisitos iniciales antes de continuar con su evaluación técnica.
 * Eliminar solicitud (Promotor) 
-   - Filtrar proyectos que no cumplan con los criterios básicos antes de continuar con su evaluación técnica y estratégica.
-* Enviar notificación avance proyecto 
-   - Mantener a los interesados informados sobre el estado de sus solicitudes y fomentar la transparencia en el proceso de gestión de proyectos.
-* Agregar Idoneidad Técnica (OTP) 
-   - Asegurar que los proyectos propuestos son viables desde el punto de vista técnico.
-* Agregar evaluación (CIO) 
-   - Evaluar la alineación de los proyectos con los objetivos estratégicos de la universidad.
+   - Filtrar proyectos que no cumplan con los criterios básicos antes de continuar con su evaluación técnica.
+* Enviar notificación avance de solicictud / proyecto 
+   - Mantener a los solicitantes informados sobre el estado de sus solicitudes.
+* Agregar evaluación técnica (OTP) 
+   - Valorar la idoneidad técnica de la solicitud y la estimación de los recursos económicos y humanos necesarios.
+* Agregar evaluación estratégica (CIO) 
+   - Evaluar la alineación de las solicitudes con los objetivos estratégicos de la universidad.
+* Cancelar solicitud (CIO)
+   - Cancelar una solicitud si el CIO lo ve conveniente.
 * Agregar prioridad (CIO) 
-   - Establecer un orden de ejecución para los proyectos basándose en su alineación estratégica, idoneidad técnica, y recursos disponibles.
+   - Establecer un orden de ejecución para las solicitudes basándose en su alineación estratégica, idoneidad técnica, y recursos disponibles.
 * Mostrar cartera de proyectos 
-   - Ofrecer acceso a los usuarios para visualizar el estado global de los proyectos y la cartera de proyectos.
-* Mostrar proyecto específico 
-   - Permitir a los interesados y evaluadores ver el estado detallado de un proyecto en particular.
+   - Ofrecer acceso a los usuarios para visualizar el estado global de la cartera de proyectos.
+* Mostrar proyectos registrados 
+   - Permitir a los usuarios ver el estado de todas las solicitudes y proyectos.
 * Modificar recursos del proyecto 
-   - Distribuir recursos humanos y económicos a los proyectos según las prioridades y disponibilidad.
+   - Distribuir recursos humanos y económicos a los proyectos.
 * Autenticar usuarios 
    - Definir y controlar el acceso de usuarios al sistema según sus roles (interesados, promotores, evaluadores, CIO).
-* Modificar estado proyecto a finalizado 
+* Modificar estado proyecto. 
    - Registrar y almacenar los proyectos finalizados para su consulta histórica y seguimiento posterior.
-* Mostrar Historial de Cambios en Proyecto 
-   - Mantener un registro de todas las modificaciones realizadas en los proyectos para asegurar la trazabilidad y responsabilidad.
-* Mostrar Evaluaciones de Proyecto 
-   - Permitir la revisión de las evaluaciones técnicas y estratégicas realizadas sobre un proyecto por la OTP y el CIO.
 ### 3.2 Reglas de negocio
 
 * Un proyecto solo puede ser evaluado por el CIO y la OTP si ha sido previamente avalado por al menos un promotor. 
