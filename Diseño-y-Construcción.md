@@ -72,13 +72,13 @@ Los servicios identificados una vez revisados los casos de uso, separado respons
 * Casos de uso relacionados:
    * Agregar Solicitud: Crear nuevas solicitudes de proyectos.
    * Eliminar Solicitud: Permitir que un promotor elimine una solicitud que no cumple con los criterios.
-   * Agregar Avalación (Promotor): Registrar el aval o rechazo de un promotor a una solicitud.
-   * Modificar Estado del Proyecto a Finalizado: Cambiar el estado de un proyecto a "Finalizado".
+   * Agregar Avalación (Promotor): Registrar el aval de un promotor a una solicitud.
+   * Modificar Estado de Solicitud / Proyecto :Modificar el estado actual de una solicitud o un proyecto.
 * Responsabilidades:
-   * Crear, validar y almacenar solicitudes de proyectos TI.
+   * Presentar solicitudes de proyectos TI.
    * Eliminar solicitudes que no cumplen con los criterios.
-   * Actualizar el estado de las solicitudes (pendiente, aprobada, finalizada).
-   * Registrar el aval o rechazo de los promotores. 
+   * Actualizar el estado de las solicitudes(pendiente avalación, pendiente evaluación técnica).
+   * Registrar el aval de los promotores. 
 ### 3.2 Servicio de Notificaciones
 * Casos de uso relacionados:
    * Enviar Notificación de Avance de Proyecto: Enviar notificaciones automáticas a los usuarios cuando haya un cambio en el estado de la solicitud o el proyecto.
