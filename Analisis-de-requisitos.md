@@ -42,8 +42,8 @@ gestionar el grado de avance de los proyectos
    - Garantizar que los proyectos propuestos cumplen con los requisitos iniciales antes de continuar con su evaluación técnica.
 * Eliminar solicitud (Promotor) 
    - Filtrar proyectos que no cumplan con los criterios básicos antes de continuar con su evaluación técnica.
-* Enviar notificación avance de solicictud / proyecto 
-   - Mantener a los solicitantes informados sobre el estado de sus solicitudes.
+* Enviar notificación cambio estado de solicictud / proyecto 
+   - Mantener a los solicitantes informados sobre el estado de sus solicitudes y proyectos.
 * Agregar evaluación técnica (OTP) 
    - Valorar la idoneidad técnica de la solicitud y la estimación de los recursos económicos y humanos necesarios.
 * Agregar evaluación estratégica (CIO) 
