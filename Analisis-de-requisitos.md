@@ -60,15 +60,13 @@ gestionar el grado de avance de los proyectos
    - Distribuir recursos humanos y económicos a los proyectos.
 * Autenticar usuarios 
    - Definir y controlar el acceso de usuarios al sistema según sus roles (interesados, promotores, evaluadores, CIO).
-* Modificar estado proyecto. 
-   - Registrar y almacenar los proyectos finalizados para su consulta histórica y seguimiento posterior.
+* Modificar estado solicitud / proyecto. 
+   - Modificar el estado actual de una solicitud o un proyecto.
 ### 3.2 Reglas de negocio
 
-* Un proyecto solo puede ser evaluado por el CIO y la OTP si ha sido previamente avalado por al menos un promotor. 
-* Un proyecto debe tener tanto una evaluación técnica por parte de la OTP como una evaluación estratégica por parte del CIO para pasar a la fase de priorización. 
-* El sistema debe permitir que las evaluaciones técnicas se basen en criterios predefinidos sobre calidad del producto, mantenibilidad, portabilidad y soporte​(Criterios-de-valoracion). 
-* El CIO debe priorizar los proyectos en función de la alineación estratégica con los objetivos institucionales y la disponibilidad de recursos​(Criterios-de-valoracion). 
-* Los interesados deben recibir notificaciones en tiempo real sobre cualquier cambio en el estado de sus proyectos o solicitudes. 
+* Una solicitud solo puede ser evaluada por la OTP si ha sido previamente avalado por un promotor. 
+* Una solicitud solo puede ser evaluada por el CIO una vez haya sido evaluada por la OTP.
+* Una solicitud debe tener tanto una evaluación técnica por parte de la OTP como una evaluación estratégica por parte del CIO para pasar a la fase de priorización. 
 
 ### 3.3 De Tecnología
 
@@ -79,9 +77,8 @@ gestionar el grado de avance de los proyectos
 ### 3.4 De Información
 
 * **Solicitudes**: Las solicitudes incluirán información como nombre del proyecto propuesto, descripción, fecha de presentación, estado actual (pendiente, avalada, rechazada), y los promotores que han dado el aval.
-* **Proyectos**: El sistema debe almacenar información de los proyectos como nombre, descripción, estado actual, recursos asignados (humanos y financieros), fechas de inicio y fin, y alineación con los objetivos estratégicos.
-* **Evaluaciones**: Las evaluaciones contendrán datos como el puntaje técnico otorgado por la OTP y el puntaje estratégico otorgado por el CIO, así como notas sobre riesgos, beneficios, e impacto​(Criterios-de-valoracion).
-* **Historial de estados**: El sistema mantendrá un registro completo del ciclo de vida de cada proyecto, desde su presentación como solicitud hasta su finalización, con fechas clave y cambios de estado.
+* **Proyectos**: Son las solicitudes que han comenzado su ejecución una vez se les ha asignado recursos, el sistema debe almacenar información de los proyectos como nombre, descripción, estado actual, recursos asignados (humanos y financieros), fechas de inicio y fin, y alineación con los objetivos estratégicos.
+* **Evaluaciones**: Las evaluaciones contendrán datos como la descripción, el tipo (tecnica, estrategica), así como notas sobre riesgos, beneficios, e impacto​(Criterios-de-valoracion).
 
 ### 3.5 No funcionales
 
@@ -106,10 +103,10 @@ Para definir los requisitos hemos usado distintas herramientas para tener distin
 * Casos de Uso.
 * Historias de Usuario.
 
-El enlace a la definición de los requisitos usando estas herramientas está aqui: [Definición de Requisitos](https://drive.google.com/file/d/147azp5bEAq6h1vQrJwXu-KWr9iFA7mX9/view?usp=sharing)
-
 ## 6. Técnica modelado requisitos usada
 
 Hemos usado la herramienta de modelado Draw.io para hacer el modelado usando UML. 
 
-El modelo es el siguiente: [Diagrama UML](https://drive.google.com/file/d/1Qger2HoW92goefFdjNxo2i5Qxy8BNOFP/view?usp=sharing)
+El modelo es el siguiente:
+
+![Diagrama Conceptual](https://drive.google.com/file/d/1Qger2HoW92goefFdjNxo2i5Qxy8BNOFP/view?usp=sharing)
