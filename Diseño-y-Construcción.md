@@ -1,14 +1,14 @@
 ## 1.  Diseño de Alto nivel
 ### 1.1 Estilo Arquitectónico
 
-Para el sistema web de gestión de la cartera de proyectos TI de la Universidad de Cádiz, el modelo arquitectónico que hemos pensado que es el más adecuado es la **Arquitectura en Capas**. Ya que este modelo es ideal para aplicaciones empresariales, donde se necesita una clara separación entre la presentación, la lógica de negocio y la persistencia de datos, facilitando así el mantenimiento, la escalabilidad y la evolución del sistema. Además, esta estructura modular mejora la reutilización de código y permite realizar modificaciones en una capa sin afectar a las demás, lo que es ideal para gestionar múltiples actores y reglas de negocio complejas, como las evaluaciones de proyectos por parte de diferentes roles.   
+Para el sistema web de gestión de la cartera de proyectos TI de la Universidad de Cádiz, el modelo arquitectónico que hemos pensado que es el más adecuado es la **Arquitectura en Capas**. Ya que este modelo es ideal para aplicaciones empresariales, donde se necesita una clara separación entre la presentación, la lógica de negocio y la persistencia de datos, facilitando así el mantenimiento, la escalabilidad y la evolución del sistema. Además, esta estructura modular mejora la reutilización de código y permite realizar modificaciones en una capa sin afectar a las demás, lo que es ideal para gestionar múltiples actores.   
 
 Las capas son: 
 
 * **Capa de Presentación** 
-La capa de presentación es la interfaz visual con la que los usuarios interactuarán a través de un navegador web. Usando Vaadin, esta capa se encargará de renderizar las vistas necesarias para que los interesados, el CIO, los promotores, y la OTP puedan interactuar con el sistema de manera intuitiva. Proporcionará:  
-  - La lógica para mostrar el estado actual de los proyectos. 
-  - El control de acciones como agregar solicitudes, evaluaciones y la visualización de proyectos. 
+La capa de presentación es la interfaz visual con la que los usuarios interactuarán a través de un navegador web. Usando Vaadin, esta capa se encargará de renderizar las vistas necesarias para que los solicitantes, el CIO, los promotores, y la OTP puedan interactuar con el sistema de manera intuitiva. Proporcionará:  
+  - La lógica para mostrar el estado actual de la cartera de proyectos y los proyectos registrados 
+  - El control de acciones como agregar solicitudes, avalación y evaluación técnica y estratégica. 
   - Delegará las acciones al back-end (capa de negocio). 
 
 * **Capa de Negocio**
