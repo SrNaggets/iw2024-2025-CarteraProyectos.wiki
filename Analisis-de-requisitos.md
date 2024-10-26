@@ -59,7 +59,7 @@ gestionar el grado de avance de los proyectos
 * Modificar recursos del proyecto 
    - Distribuir recursos humanos y económicos a los proyectos.
 * Autenticar usuarios 
-   - Definir y controlar el acceso de usuarios al sistema según sus roles (interesados, promotores, evaluadores, CIO).
+   - Definir y controlar el acceso de usuarios al sistema según sus roles (solicitantes, promotores, evaluadores, CIO).
 * Modificar estado solicitud / proyecto. 
    - Modificar el estado actual de una solicitud o un proyecto.
 ### 3.2 Reglas de negocio
