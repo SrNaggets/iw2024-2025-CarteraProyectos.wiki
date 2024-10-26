@@ -106,7 +106,3 @@ Para definir los requisitos hemos usado distintas herramientas para tener distin
 ## 6. Técnica modelado requisitos usada
 
 Hemos usado la herramienta de modelado Draw.io para hacer el modelado usando UML. 
-
-El modelo es el siguiente:
-
-![Diagrama Conceptual](https://drive.google.com/file/d/1Qger2HoW92goefFdjNxo2i5Qxy8BNOFP/view?usp=sharing)
