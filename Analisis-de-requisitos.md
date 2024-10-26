@@ -78,7 +78,8 @@ gestionar el grado de avance de los proyectos
 
 * **Solicitudes**: Las solicitudes incluirán información como nombre del proyecto propuesto, descripción, fecha de presentación, estado actual (pendiente, avalada, rechazada), y los promotores que han dado el aval.
 * **Proyectos**: Son las solicitudes que han comenzado su ejecución una vez se les ha asignado recursos, el sistema debe almacenar información de los proyectos como nombre, descripción, estado actual, recursos asignados (humanos y financieros), fechas de inicio y fin, y alineación con los objetivos estratégicos.
-* **Evaluaciones**: Las evaluaciones contendrán datos como la descripción, el tipo (tecnica, estrategica), así como notas sobre riesgos, beneficios, e impacto​(Criterios-de-valoracion).
+* **Evaluacion Técnica**: La evaluación contendrá datos como la descripción, la idoneidad técnica, recursos humanos y económicos estimados
+* **Evaluacion Estratégica**: La evaluación contendrá datos como la descripción y alineamiento estratégico.
 
 ### 3.5 No funcionales
 
