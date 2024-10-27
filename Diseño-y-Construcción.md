@@ -52,8 +52,13 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 ## 2. Diseño de Bajo nivel
 ### 2.1 Historias de Usuario y Casos de uso
 
-La historias de usuario se pueden visualizar aquí:  [Historias de Usuario](https://drive.google.com/file/d/1mSS6Lc3jhB3mzA8oEmhBk1aEaAzQsJTU/view?usp=sharing)   
-Los casos de uso se puede visualizar aquí: [Casos de Uso](https://drive.google.com/file/d/147azp5bEAq6h1vQrJwXu-KWr9iFA7mX9/view?usp=sharing)
+* La historias de usuario son:
+
+<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/Historias%20de%20Usuario.png" width="700" />
+
+***
+
+* Los casos de uso son
 
 ### 2.2 Diagrama de clases
 
