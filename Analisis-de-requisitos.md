@@ -48,7 +48,8 @@ o bien el CIO cancele aquellas que decida que no son acordes al plan estratégic
 * Agregar proyecto
    - El sistema agrega un proyecto elegido por el CIO.
 * Eliminar proyecto
-   - El sistema elimina un proyecto en su implantación que el CIO considere que no cumple con los objetivos previstos.
+   - El sistema elimina un proyecto en su implantación que el CIO considere que no cumple con los objetivos previstos 
+o porque haya superado su fecha límite.
 * Mostrar proyecto
    - El sistema muestra los datos de un proyecto.
 * Modificar proyecto
@@ -70,9 +71,14 @@ o bien el CIO cancele aquellas que decida que no son acordes al plan estratégic
 
 ### 3.2 Reglas de negocio
 
-* Una solicitud solo puede ser evaluada por la OTP si ha sido previamente avalado por un promotor. 
-* Una solicitud solo puede ser evaluada por el CIO una vez haya sido evaluada por la OTP.
-* Una solicitud debe tener tanto una evaluación técnica por parte de la OTP como una evaluación estratégica por parte del CIO para pasar a la fase de priorización. 
+* Una solicitud necesita ser avalada por un promotor para proceder a su evaluación técnica y su evaluación estratégica. 
+* Una solicitud necesita tener su evaluación técnica y estratégica para poder proceder a su priorización.
+* Una solicitud solo puede ser avalada por el promotor indicado en dicha solicitud.
+* Los únicos roles que pueden eliminar una solicitud son el promotor y el CIO.
+* Los únicos que pueden vsiualizar los detalles de una evaluación técnica o estratégica de una solicitud son el solicitante y el CIO.
+* El único rol que puede crear, eliminar y modificar un proyecto es el CIO.
+* Si un proyecto no está finalizado para su fecha límite es eliminado.
+* Un proyecto necesita haber cumplido con sus objetivos para ser finalizado.
 
 ### 3.3 De Tecnología
 
