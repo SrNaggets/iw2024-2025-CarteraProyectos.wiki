@@ -92,10 +92,11 @@ o porque haya superado su fecha límite.
 
 ### 3.4 De Información
 
-* **Solicitudes**: Las solicitudes incluirán información como nombre del proyecto propuesto, descripción, fecha de presentación, estado actual (pendiente avalación, pendiente evaluación, pendiente priorización), fecha de funcionamiento, promotor que debe avalarla, la importancia para el promotor etc...
-* **Proyectos**: Son las solicitudes que han comenzado su ejecución una vez se les ha asignado recursos, el sistema debe almacenar información de los proyectos como nombre, descripción, estado actual, recursos asignados (humanos y financieros), fecha de inicio , objetivos, etc...
+* **Solicitud**: Las solicitudes incluirán información como nombre del proyecto propuesto, descripción, fecha de presentación, estado actual (pendiente avalación, pendiente evaluación, pendiente priorización), fecha de funcionamiento, promotor que debe avalarla, la importancia para el promotor etc...
+* **Proyecto**: Son las solicitudes que han comenzado su ejecución una vez se les ha asignado recursos, el sistema debe almacenar información de los proyectos como nombre, descripción, estado actual, recursos asignados (humanos y financieros), fecha de inicio , objetivos, etc...
 * **Evaluacion Técnica**: La evaluación contendrá datos como la descripción, la idoneidad técnica, recursos humanos y económicos estimados.
 * **Evaluacion Estratégica**: La evaluación contendrá datos como la descripción y alineamiento estratégico.
+* **Usuario**: Contendran información como el nombre, rol, usuario y contraseña.
 
 ### 3.5 No funcionales
 
@@ -119,8 +120,8 @@ Los requisitos se han captado gracias a la información aportada por el profesor
 Para definir los requisitos hemos usado distintas herramientas para tener distintos enfoques que puedan aportar varias formas de entender el sistema para facilitar su comprensión:
 
 * Lenguaje Natural.
-* Casos de Uso.
-* Historias de Usuario.
+* Casos de Uso, los cuales vienen especificados en el diseño de bajo nivel.
+* Historias de Usuario, los cuales vienen especificados en el diseño de bajo nivel.
 
 ## 6. Técnica modelado requisitos usada
 
