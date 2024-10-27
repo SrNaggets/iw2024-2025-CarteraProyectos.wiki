@@ -37,31 +37,35 @@ gestionar el grado de avance de los proyectos
 ### 3.1 Funcionales
 
 * Agregar solicitud 
-   - Permitir a los usuarios solicitar proyectos TI.
-* Agregar avalación (Promotor) 
-   - Garantizar que los proyectos propuestos cumplen con los requisitos iniciales antes de continuar con su evaluación técnica.
-* Eliminar solicitud (Promotor) 
-   - Filtrar proyectos que no cumplan con los criterios básicos antes de continuar con su evaluación técnica.
-* Enviar notificación cambio estado de solicictud / proyecto 
-   - Mantener a los solicitantes informados sobre el estado de sus solicitudes y proyectos.
-* Agregar evaluación técnica (OTP) 
-   - Valorar la idoneidad técnica de la solicitud y la estimación de los recursos económicos y humanos necesarios.
-* Agregar evaluación estratégica (CIO) 
-   - Evaluar la alineación de las solicitudes con los objetivos estratégicos de la universidad.
-* Cancelar solicitud (CIO)
-   - Cancelar una solicitud si el CIO lo ve conveniente.
-* Agregar prioridad (CIO) 
-   - Establecer un orden de ejecución para las solicitudes basándose en su alineación estratégica, idoneidad técnica, y recursos disponibles.
+   - El sistema agrega una solicitud TI cuando el solicitante rellena correctamente el formulario.
+* Modificar solicitud  
+   - El sistema modifica el estado de una solicitud para que sea acorde al estado actual, para definir su prioridad por el CIO o porque se deban corregir otros datos que sean incorrectos. 
+* Eliminar solicitud  
+   - El sistema elimina solicitudes cuando bien el promotor no avale aquellas que no cumplan con los criterios básicos  
+o bien el CIO cancele aquellas que decida que no son acordes al plan estratégico de la universidad.
+* Mostrar solicitud
+   - El sistema muestra los datos de una solicitud.
+* Agregar proyecto
+   - El sistema agrega un proyecto elegido por el CIO.
+* Eliminar proyecto
+   - El sistema elimina un proyecto en su implantación que el CIO considere que no cumple con los objetivos previstos.
+* Mostrar proyecto
+   - El sistema muestra los datos de un proyecto.
+* Modificar proyecto
+   - El sistema modifica modifica los recursos de un proyecto según las indicaciones del CIO.
+* Agregar evaluación técnica  
+   - El sistema registra la idoneidad técnica de la solicitud y la estimación de los recursos económicos y humanos necesarios.
+* Mostrar evaluación técnica
+   - El sistema muestra los datos de la evaluación técnica de la OTP para que pueda ser visualizada por el CIO o el solicitante.
+* Agregar evaluación estratégica  
+   - El sistema registra la evaluación estratégica realizada por el CIO para una solicitud basada en la alineación con los objetivos estratégicos de la universidad.
+* Mostrar evaluación estratégica
+   - El sistema muestra los datos de la evaluación estratégica del CIO para que pueda ser visualizada por el CIO o el solicitante.
 * Mostrar cartera de proyectos 
-   - Ofrecer acceso a los usuarios para visualizar el estado global de la cartera de proyectos.
-* Mostrar proyectos registrados 
-   - Permitir a los usuarios ver el estado de todas las solicitudes y proyectos.
-* Modificar recursos del proyecto 
-   - Distribuir recursos humanos y económicos a los proyectos.
+   - El sistema muestra a los usuarios el estado global de la cartera de proyectos.
 * Autenticar usuarios 
-   - Definir y controlar el acceso de usuarios al sistema según sus roles (solicitantes, promotores, evaluadores, CIO).
-* Modificar estado solicitud / proyecto. 
-   - Modificar el estado actual de una solicitud o un proyecto.
+   - El sistema autentica a los usuarios al sistema según sus roles (solicitantes, promotores, evaluadores, CIO).
+
 ### 3.2 Reglas de negocio
 
 * Una solicitud solo puede ser evaluada por la OTP si ha sido previamente avalado por un promotor. 
