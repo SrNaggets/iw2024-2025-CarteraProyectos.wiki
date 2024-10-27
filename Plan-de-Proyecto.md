@@ -28,11 +28,11 @@
 
   Hemos dividido el desarrollo del proyecto en 6 hitos: 
 
-* Hito 1: Familiarizarse con el enunciado, IntellIJ, hacer el Analisis, el Diseño, y la slección de vistas y creación de wireframes. 
-* Hito 2: Implementación de mecanismo de autenticación y vista principal. 
-* Hito 3: Funcionalidades de las solicitudes, avalación y notificación. 
-* Hito 4: Implementar las funcionalidades del OTP y el CIO.
-* Hito 5: Cabos sueltos. 
+* Hito 1: Familiarizarse con el enunciado, IntellIJ, hacer el Analisis, el Diseño, y la selección de vistas y creación de wireframes. 
+* Hito 2: Servicio de Autenticación y Control de Acceso 
+* Hito 3: Servicio de Gestión de Solicitudes y Servicio de Notificaciones. 
+* Hito 4: Servicio de Evaluación Técnica, Servicio de Evaluación Estratégica y Servicio de Priorización de Proyectos (CIO).
+* Hito 5: Servicio de Gestión de Proyectos. 
 * Hito 6: Evaluación y despliegue. 
 
 
