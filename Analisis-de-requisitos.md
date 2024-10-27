@@ -75,10 +75,14 @@ o porque haya superado su fecha límite.
 * Una solicitud necesita tener su evaluación técnica y estratégica para poder proceder a su priorización.
 * Una solicitud solo puede ser avalada por el promotor indicado en dicha solicitud.
 * Los únicos roles que pueden eliminar una solicitud son el promotor y el CIO.
-* Los únicos que pueden vsiualizar los detalles de una evaluación técnica o estratégica de una solicitud son el solicitante y el CIO.
+* Los únicos que pueden visualizar los detalles de una evaluación técnica o estratégica de una solicitud son el propio solicitante y el CIO.
 * El único rol que puede crear, eliminar y modificar un proyecto es el CIO.
 * Si un proyecto no está finalizado para su fecha límite es eliminado.
 * Un proyecto necesita haber cumplido con sus objetivos para ser finalizado.
+* El solicitante debe ser notificado de cada cambio en sus solicitudes o proyectos.
+* Todos los usuarios deben poder visualizar el estado de la cartera de proyectos.
+* Los usuarios mediante el mecanismo de autenticación solo deben ser capaces de acceder a las funcionalidades de su rol.
+* El CIO debe realizar la priorización de los proyectos en base a la oportunidad estratégica, la idoneidad técnica y los recursos (humanos y económicos) disponibles.
 
 ### 3.3 De Tecnología
 
