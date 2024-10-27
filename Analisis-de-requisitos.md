@@ -92,17 +92,19 @@ o porque haya superado su fecha límite.
 
 ### 3.4 De Información
 
-* **Solicitudes**: Las solicitudes incluirán información como nombre del proyecto propuesto, descripción, fecha de presentación, estado actual (pendiente, avalada, rechazada), y los promotores que han dado el aval.
-* **Proyectos**: Son las solicitudes que han comenzado su ejecución una vez se les ha asignado recursos, el sistema debe almacenar información de los proyectos como nombre, descripción, estado actual, recursos asignados (humanos y financieros), fechas de inicio y fin, y alineación con los objetivos estratégicos.
-* **Evaluacion Técnica**: La evaluación contendrá datos como la descripción, la idoneidad técnica, recursos humanos y económicos estimados
+* **Solicitudes**: Las solicitudes incluirán información como nombre del proyecto propuesto, descripción, fecha de presentación, estado actual (pendiente avalación, pendiente evaluación, pendiente priorización), fecha de funcionamiento, promotor que debe avalarla, la importancia para el promotor etc...
+* **Proyectos**: Son las solicitudes que han comenzado su ejecución una vez se les ha asignado recursos, el sistema debe almacenar información de los proyectos como nombre, descripción, estado actual, recursos asignados (humanos y financieros), fecha de inicio , objetivos, etc...
+* **Evaluacion Técnica**: La evaluación contendrá datos como la descripción, la idoneidad técnica, recursos humanos y económicos estimados.
 * **Evaluacion Estratégica**: La evaluación contendrá datos como la descripción y alineamiento estratégico.
 
 ### 3.5 No funcionales
 
-* **Rendimiento**: El tiempo de respuesta no debe superar los 2 segundos para cargar la lista de proyectos o solicitudes en condiciones normales de operación. 
-* **Escalabilidad**: El sistema debe ser capaz de soportar múltiples usuarios simultáneamente, sin degradar el rendimiento, dado que varios interesados, evaluadores y administradores accederán al sistema a la vez.
+Aquí están los que hemos considerado que son mas relevantes para nuestro sistema.
+
+* **Rendimiento**: El tiempo de respuesta no debe superar los 2 segundos para mostrar laas solicitudes, proyectos, etc...
+* **Escalabilidad**: El sistema debe ser capaz de soportar múltiples usuarios simultáneamente, sin degradar el rendimiento, dado que varios usuarios pueden acceder al sistema a la vez.
 * **Seguridad**: El sistema debe incluir autenticación y autorización de usuarios para que cada rol pueda acceder solo a sus respectivas funciones.
-* **Compatibilidad**: El sistema debe ser accesible desde navegadores web modernos y dispositivos móviles.
+* **Compatibilidad**: El sistema debe ser accesible desde navegadores web y dispositivos móviles.
 * **Usabilidad**: La web debe ser sencilla de usar, intuitiva y de fácil aprendizaje para garantizar una experiencia cómoda a los usuarios.
 * **Accesibilidad**: La web debe ser accesible para usuarios como capacidades limitadas.
 
