@@ -65,6 +65,8 @@ o bien el CIO cancele aquellas que decida que no son acordes al plan estratégic
    - El sistema muestra a los usuarios el estado global de la cartera de proyectos.
 * Autenticar usuarios 
    - El sistema autentica a los usuarios al sistema según sus roles (solicitantes, promotores, evaluadores, CIO).
+* Enviar notificación
+   - El sistema notifica a los solicitantes de los cambios de estado de sus proyectos y solicitudes.
 
 ### 3.2 Reglas de negocio
 
