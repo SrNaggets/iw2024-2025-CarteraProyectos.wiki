@@ -98,14 +98,16 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 
 ### 4. Evaluación Estratégica
 - **Actor:** CIO
-- **Descripción:** El CIO evalúa estratégicamente las solicitudes para determinar su alineación con los objetivos de la universidad.
-- **Precondiciones:** La solicitud ha sido avalada por el promotor.
+- **Descripción:** El CIO evalúa estratégicamente las solicitudes para determinar su alineación con los objetivos de la universidad. Si lo considera necesario, puede cancelar la solicitud en este punto en función de su alineación estratégica.
+- **Precondiciones:** Ninguna en cuanto al orden de la evaluación técnica.
 - **Flujo principal:**
   1. El CIO visualiza las solicitudes en estado “pendiente de evaluación estratégica”.
   2. Selecciona una solicitud para evaluar.
   3. Completa la evaluación estratégica en función de la alineación con los objetivos de la universidad.
-  4. El sistema guarda la evaluación y cambia el estado de la solicitud a "evaluación estratégica completada".
-- **Postcondiciones:** La evaluación estratégica es registrada, y el solicitante recibe una notificación del cambio de estado.
+  4. Si la solicitud no está alineada con los objetivos estratégicos, el CIO puede optar por cancelar la solicitud.
+     - El sistema cambia el estado a “cancelada” y notifica al solicitante.
+  5. Si la solicitud está alineada estratégicamente, el sistema guarda la evaluación y actualiza el estado a "evaluación estratégica completada".
+- **Postcondiciones:** La evaluación estratégica es registrada, y el solicitante recibe una notificación del cambio de estado o de la cancelación de su solicitud, si aplica.
 
 ### 5. Cancelar Proyecto
 - **Actor:** CIO
