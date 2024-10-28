@@ -62,7 +62,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 
 ### 2.2 Diagrama de clases
 
-El diagrama de clases se puede consultar aquí: [Modelo de Clases](https://drive.google.com/file/d/1Qger2HoW92goefFdjNxo2i5Qxy8BNOFP/view?usp=sharing)
+![Diagrama Conceptual](https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/Diagrama_UML.png)
 
 ### 2.3 Diagramas de secuencia
 
