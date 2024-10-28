@@ -60,10 +60,6 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 
 * Los casos de uso son:
 
-Aquí tienes los casos de uso formateados para que puedas pegarlos en la wiki de GitHub y se visualicen correctamente:
-
----
-
 ## Casos de Uso
 
 ### 1. Hacer Solicitud
@@ -182,9 +178,16 @@ Aquí tienes los casos de uso formateados para que puedas pegarlos en la wiki de
 Para hacer los diagramas de secuencia hemos usado la herramienta  [PlantText](https://www.planttext.com/). 
 Hemos realizado solo los diagramas de alguno de los casos de uso mas significativos para no hacer de cada uno. 
 
-* Diagrama [Avalar_Rechazar_Solicitud](https://drive.google.com/file/d/1bNjKPvVXcuzMFE4qbBvQccpuuHCrPcZ8/view?usp=sharing)
-* Diagrama [Agregar_Solicitud](https://drive.google.com/file/d/1M4gb4_kc3nJ2m7mVQ3GGQFtqluK4dtU1/view?usp=sharing)
-* Diagrama [Evaluar_Proyecto](https://drive.google.com/file/d/1foRth_Xl_TolZ3GOnBeF3xU3ENKfpets/view?usp=sharing)
+* Diagrama Avalar Solicitud
+<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/DiagramaSecuencia_AvalarSolicitud.png" width="500" /> 
+
+* Diagrama Evaluacion Estratégica
+<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/DiagramaSecuencia_EvaluacionEstrategica.png" width="500" /> 
+
+* Diagrama Asignar Recursos
+<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/DiagramaSecuencia_AsignarRecursos.png" width="500" /> 
+
+***
 
 ### 2.4 Contrato de las operaciones
 
