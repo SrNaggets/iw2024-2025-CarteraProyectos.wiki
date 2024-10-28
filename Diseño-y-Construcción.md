@@ -58,7 +58,11 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 
 ***
 
-* Los casos de uso son
+* Los casos de uso son:
+
+
+
+***
 
 ### 2.2 Diagrama de clases
 
