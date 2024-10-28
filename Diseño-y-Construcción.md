@@ -204,8 +204,6 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El sistema notifica al promotor correspondiente.
 - **Efectos Colaterales:** La solicitud queda visible para el promotor asignado.
 
----
-
 #### 2. `aprobarSolicitud(solicitudId)`
 
 - **Responsabilidad:** Cambiar el estado de una solicitud a "Avalada" si el promotor decide aprobarla.
@@ -215,8 +213,6 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El estado de la solicitud cambia a "pendiente de evaluación técnica".
   - El solicitante recibe una notificación de que su solicitud ha sido aprobada.
 - **Efectos Colaterales:** La solicitud pasa a estar visible para los miembros de la OTP.
-
----
 
 #### 3. `rechazarSolicitud(solicitudId)`
 
@@ -228,8 +224,6 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El solicitante recibe una notificación del rechazo de su solicitud.
 - **Efectos Colaterales:** La solicitud ya no es accesible para la evaluación técnica o estratégica.
 
----
-
 #### 4. `evaluarTecnica(solicitudId, evaluacionData)`
 
 - **Responsabilidad:** Registrar la evaluación técnica de una solicitud, indicando la viabilidad técnica y los recursos necesarios.
@@ -239,8 +233,6 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - La evaluación técnica se guarda en el sistema y la solicitud se actualiza a "evaluación técnica completada".
   - El solicitante recibe una notificación sobre la finalización de la evaluación técnica.
 - **Efectos Colaterales:** La solicitud queda disponible para la evaluación estratégica.
-
----
 
 #### 5. `evaluarEstrategia(solicitudId, evaluacionData)`
 
@@ -252,8 +244,6 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El solicitante es notificado del resultado de la evaluación estratégica o de la cancelación.
 - **Efectos Colaterales:** La solicitud se mueve al siguiente paso del proceso si la evaluación es completada positivamente.
 
----
-
 #### 6. `priorizarSolicitud(solicitudId, prioridad)`
 
 - **Responsabilidad:** Asignar una prioridad a una solicitud evaluada técnica y estratégicamente.
@@ -263,8 +253,6 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - La prioridad se registra en el sistema.
   - El solicitante es notificado de la asignación de la prioridad.
 - **Efectos Colaterales:** La solicitud priorizada queda disponible para la asignación de recursos.
-
----
 
 #### 7. `asignarRecursos(solicitudId, recursosData)`
 
@@ -276,8 +264,6 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El estado del proyecto es actualizado a "En ejecución" y el solicitante recibe una notificación.
 - **Efectos Colaterales:** El proyecto pasa a estar visible en el sistema de gestión de la cartera de proyectos.
 
----
-
 #### 8. `modificarRecursosProyecto(proyectoId, recursosData)`
 
 - **Responsabilidad:** Ajustar los recursos asignados a un proyecto en ejecución según las necesidades actuales.
@@ -287,8 +273,6 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - Los recursos del proyecto se actualizan en el sistema.
 - **Efectos Colaterales:** Los cambios en recursos son reflejados en el sistema y accesibles para el CIO y otros usuarios relevantes.
 
----
-
 #### 9. `mostrarEstadoCarteraProyectos()`
 
 - **Responsabilidad:** Permitir a los usuarios consultar el estado general de la cartera de proyectos.
@@ -297,8 +281,6 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El sistema muestra la información actualizada de la cartera de proyectos.
 - **Efectos Colaterales:** No hay efectos colaterales, ya que se trata de una operación de consulta.
 
----
-
 #### 10. `mostrarEstadoProyecto(proyectoId)`
 
 - **Responsabilidad:** Mostrar el estado y los detalles específicos de un proyecto en particular.
@@ -306,8 +288,6 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
 - **Postcondiciones:**
   - El sistema muestra los detalles y el estado actual del proyecto seleccionado.
 - **Efectos Colaterales:** No hay efectos colaterales, ya que se trata de una operación de consulta.
-
----
 
 #### 11. `enviarNotificación(usuarioId, mensaje)`
 
@@ -330,56 +310,71 @@ Para la base de datos, vamos a usar una BD relacional. En nuestro caso haremos u
 
 Los servicios identificados una vez revisados los casos de uso, separado responsabilidades, identificado responsabilidades transversales como las notificaciones y evaluado los cambios de estado de las entidades como las solicitudes y los proyectos, son:
 
-### 3.1 Servicio de Gestión de Solicitudes 
-* Casos de uso relacionados:
-   * Agregar Solicitud: Crear nuevas solicitudes de proyectos.
-   * Eliminar Solicitud: Permitir que un promotor elimine una solicitud que no cumple con los criterios.
-   * Agregar Avalación (Promotor): Registrar el aval de un promotor a una solicitud.
-   * Modificar Estado de Solicitud / Proyecto :Modificar el estado actual de una solicitud o un proyecto.
-* Responsabilidades:
-   * Presentar solicitudes de proyectos TI.
-   * Eliminar solicitudes que no cumplen con los criterios.
-   * Actualizar el estado de las solicitudes(pendiente avalación, pendiente evaluación técnica).
-   * Registrar el aval de los promotores. 
-### 3.2 Servicio de Notificaciones
-* Casos de uso relacionados:
-   * Enviar Notificación de Avance de Proyecto: Enviar notificaciones automáticas a los usuarios cuando haya un cambio en el estado de la solicitud o el proyecto.
-   * Modificar Estado de Solicitud / Proyecto :Modificar el estado actual de una solicitud o un proyecto.
-* Responsabilidades:
-   * Detectar cambios en el estado de las solicitudes y proyectos.
-   * Enviar notificaciones a los solicitantes sobre cambios importantes sobre sus solicitudes o proyectos.
-### 3.3 Servicio de Evaluación Técnica (OTP)
-* Casos de uso relacionados:
-   * Agregar Idoneidad Técnica (OTP): Permitir a los miembros de la OTP evaluar la viabilidad técnica de las solicitudes.
-* Responsabilidades:
-   * Registrar y gestionar las evaluaciones técnicas de los proyectos.
-### 3.4 Servicio de Evaluación Estratégica (CIO)
-* Casos de uso relacionados:
-   * Agregar Evaluación (CIO): Registrar la evaluación del CIO sobre la alineación estratégica de las solicitudes con los objetivos de la universidad.
-* Responsabilidades:
-   * Registrar la evaluación estratégica y el alineamiento con los objetivos de la universidad.
-### 3.5 Servicio de Priorización de Proyectos (CIO)
-* Casos de uso relacionados:
-   * Agregar Prioridad (CIO): Establecer la prioridad de las solicitudes en función de los recursos, evaluación técnica y alineación estratégica.
-* Responsabilidades:
-   * Asignar prioridades a los proyectos con base en su evaluación técnica y estratégica.
-   * Gestionar la lista de prioridades de proyectos para facilitar la toma de decisiones sobre cuáles proyectos ejecutar primero.
-### 3.6 Servicio de Gestión de Proyectos
-* Casos de uso relacionados:
-   * Mostrar Cartera de Proyectos: Mostrar el estado general de todos los proyectos en la cartera.
-   * Mostrar Solicitudes y Proyectos registrados: Permitir a los usuarios ver el estado de todas las solicitudes y proyectos.
-   * Modificar Recursos del Proyecto: Permitir al CIO modificar los recursos asignados (humanos o financieros) a un proyecto.
-* Responsabilidades:
-   * Gestionar el estado de los proyectos en la cartera.
-   * Mostrar los detalles de las solicitudes y proyectos.
-   * Permitir al CIO ajustar los recursos asignados a cada proyecto.
-### 3.7 Servicio de Autenticación y Control de Acceso
-* Casos de uso relacionados:
-   * Autenticar Usuarios: Autenticar a los usuarios antes de que accedan a las funcionalidades del sistema.
-* Responsabilidades:
-   * Validar las credenciales de los usuarios.
-   * Gestionar el control de acceso en función de los roles de los usuarios (Interesado, Promotor, CIO, OTP).
+Aquí tienes la información de los servicios actualizada, utilizando el formato especificado para los **Casos de Uso**.
 
+### 3.1 Servicio de Gestión de Solicitudes 
+* **Casos de Uso Relacionados:**
+   * **Hacer Solicitud:** Crear nuevas solicitudes de proyectos TI.
+   * **Avalar Solicitud:** Permitir que un promotor apruebe o rechace una solicitud.
+   * **Modificar Estado de Solicitud / Proyecto:** Actualizar el estado de las solicitudes o proyectos según el flujo de trabajo.
+* **Responsabilidades:**
+   * Permitir a los solicitantes presentar solicitudes de proyectos TI.
+   * Gestionar la eliminación de solicitudes que no cumplan los criterios de avalación.
+   * Actualizar el estado de las solicitudes y proyectos (e.g., "pendiente de avalación", "pendiente de evaluación técnica").
+   * Registrar y gestionar el aval o rechazo de solicitudes por parte de los promotores.
+
+### 3.2 Servicio de Notificaciones
+* **Casos de Uso Relacionados:**
+   * **Enviar Notificación de Cambio de Estado:** Enviar notificaciones automáticas a los usuarios cuando haya un cambio en el estado de la solicitud o el proyecto.
+   * **Modificar Estado de Solicitud / Proyecto:** Detectar y notificar cambios en el estado actual de una solicitud o un proyecto.
+* **Responsabilidades:**
+   * Detectar cambios en el estado de las solicitudes y proyectos.
+   * Enviar notificaciones a los solicitantes sobre cambios importantes en sus solicitudes o proyectos para mantenerlos informados del progreso.
+
+### 3.3 Servicio de Evaluación Técnica (OTP)
+* **Casos de Uso Relacionados:**
+   * **Evaluación Técnica y Requisitos:** Permitir a los miembros de la OTP evaluar la viabilidad técnica de las solicitudes.
+* **Responsabilidades:**
+   * Registrar y gestionar las evaluaciones técnicas de los proyectos, incluyendo viabilidad técnica, recursos humanos y económicos necesarios.
+   * Actualizar el estado de la solicitud a "evaluación técnica completada" una vez que la evaluación técnica haya sido registrada.
+
+### 3.4 Servicio de Evaluación Estratégica (CIO)
+* **Casos de Uso Relacionados:**
+   * **Evaluación Estratégica:** Permitir al CIO evaluar estratégicamente las solicitudes y cancelar aquellas que no estén alineadas con los objetivos de la universidad.
+* **Responsabilidades:**
+   * Registrar la evaluación estratégica de cada solicitud.
+   * Determinar el alineamiento de la solicitud con los objetivos de la universidad y cancelar aquellas que no cumplan los criterios.
+   * Notificar al solicitante sobre el resultado de la evaluación o la cancelación, si corresponde.
+
+### 3.5 Servicio de Priorización de Proyectos (CIO)
+* **Casos de Uso Relacionados:**
+   * **Priorizar Solicitudes:** Establecer la prioridad de las solicitudes en función de los recursos disponibles, evaluación técnica y alineación estratégica.
+* **Responsabilidades:**
+   * Asignar prioridades a las solicitudes de proyectos en función de su evaluación técnica y estratégica.
+   * Gestionar la lista de prioridades de proyectos para facilitar la toma de decisiones sobre cuáles proyectos ejecutar primero.
+   * Notificar al solicitante sobre la prioridad asignada a su solicitud.
+
+### 3.6 Servicio de Gestión de Proyectos
+* **Casos de Uso Relacionados:**
+   * **Visualizar Estado de la Cartera de Proyectos:** Mostrar el estado general de todos los proyectos en la cartera.
+   * **Visualizar Estado de un Proyecto:** Permitir a los usuarios ver el estado de una solicitud o proyecto específico.
+   * **Modificar Recursos:** Permitir al CIO ajustar los recursos asignados (humanos o financieros) a un proyecto en curso.
+   * **Asignar Recursos** El CIO asigna los recursos necesarios para iniciar un proyecto basado en una solicitud priorizada..
+* **Responsabilidades:**
+   * Gestionar el estado y los detalles de los proyectos en la cartera, asegurando visibilidad y trazabilidad de cada uno.
+   * Permitir al CIO modificar los recursos asignados a cada proyecto en función de las necesidades actuales.
+   * Facilitar la visualización del estado de la cartera de proyectos a todos los usuarios y permitir la consulta específica de proyectos.
+
+### 3.7 Servicio de Autenticación y Control de Acceso
+* **Casos de Uso Relacionados:**
+   * **Autenticar Usuarios:** Autenticar a los usuarios antes de que accedan a las funcionalidades del sistema.
+* **Responsabilidades:**
+   * Validar las credenciales de los usuarios para garantizar el acceso seguro.
+   * Gestionar el control de acceso en función de los roles de los usuarios (Interesado, Promotor, CIO, OTP) para limitar el acceso a funcionalidades específicas según los permisos de cada rol.
+
+ 
+
+Este desglose asegura que cada servicio tenga claras sus responsabilidades y casos de uso relacionados, lo que facilita el diseño modular y la implementación.
 ## 4. Diseño de las Reglas de Negocio
 ## 5. Procesos de Negocio
 
