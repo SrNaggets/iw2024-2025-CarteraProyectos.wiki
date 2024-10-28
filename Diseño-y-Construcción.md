@@ -52,7 +52,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 ## 2. Diseño de Bajo nivel
 ### 2.1 Historias de Usuario y Casos de uso
 
-* La historias de usuario son:
+*  La historias de usuario son:
 
 <img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/Historias%20de%20Usuario.png" width="700" />
 
@@ -60,9 +60,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 
 * Los casos de uso son:
 
-## Casos de Uso
-
-### 1. Hacer Solicitud
+#### Hacer Solicitud
 - **Actor:** Solicitante
 - **Descripción:** El solicitante completa y envía un formulario de solicitud para un nuevo proyecto de TI.
 - **Precondiciones:** El solicitante está autenticado en el sistema.
@@ -74,7 +72,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
   5. El sistema confirma que la solicitud ha sido enviada y muestra el estado “pendiente de avalación”.
 - **Postcondiciones:** La solicitud se registra y queda pendiente de avalación por el promotor.
 
-### 2. Avalar Solicitud
+#### Avalar Solicitud
 - **Actor:** Promotor
 - **Descripción:** El promotor visualiza las solicitudes en las que ha sido asignado y decide si avalar o rechazar la solicitud.
 - **Precondiciones:** El promotor está autenticado y tiene solicitudes pendientes de avalar.
@@ -85,7 +83,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
   4. Si avala, la solicitud pasa al estado “pendiente de evaluación técnica”; si rechaza, el solicitante es notificado.
 - **Postcondiciones:** La solicitud es avalada o rechazada, y el solicitante recibe una notificación del cambio de estado.
 
-### 3. Evaluación Técnica y Requisitos
+#### Evaluación Técnica y Requisitos
 - **Actor:** Miembro de la OTP
 - **Descripción:** El miembro de la OTP realiza la evaluación técnica de las solicitudes en estado "pendiente de evaluación técnica".
 - **Precondiciones:** La solicitud ha sido avalada por el promotor.
@@ -96,7 +94,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
   4. El sistema guarda la evaluación técnica y actualiza el estado a "evaluación técnica completada".
 - **Postcondiciones:** La evaluación técnica es registrada, y el solicitante es notificado.
 
-### 4. Evaluación Estratégica
+#### Evaluación Estratégica
 - **Actor:** CIO
 - **Descripción:** El CIO evalúa estratégicamente las solicitudes para determinar su alineación con los objetivos de la universidad. Si lo considera necesario, puede cancelar la solicitud en este punto en función de su alineación estratégica.
 - **Precondiciones:** Ninguna en cuanto al orden de la evaluación técnica.
@@ -109,7 +107,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
   5. Si la solicitud está alineada estratégicamente, el sistema guarda la evaluación y actualiza el estado a "evaluación estratégica completada".
 - **Postcondiciones:** La evaluación estratégica es registrada, y el solicitante recibe una notificación del cambio de estado o de la cancelación de su solicitud, si aplica.
 
-### 5. Cancelar Proyecto
+#### Cancelar Proyecto
 - **Actor:** CIO
 - **Descripción:** El CIO cancela un proyecto en curso si no cumple con los objetivos o ha superado su fecha límite.
 - **Precondiciones:** El proyecto está en curso.
@@ -120,7 +118,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
   4. El sistema actualiza el estado a “cancelado” y notifica al solicitante.
 - **Postcondiciones:** El proyecto es cancelado y el solicitante recibe una notificación.
 
-### 6. Priorizar Solicitudes
+#### Priorizar Solicitudes
 - **Actor:** CIO
 - **Descripción:** El CIO prioriza las solicitudes en estado "pendiente de priorización".
 - **Precondiciones:** Las solicitudes deben haber completado la evaluación técnica y estratégica.
@@ -130,7 +128,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
   3. Registra la prioridad y confirma la acción.
 - **Postcondiciones:** Las solicitudes son priorizadas y notificadas al solicitante.
 
-### 7. Asignar Recursos (Iniciar Proyecto)
+#### Asignar Recursos (Iniciar Proyecto)
 - **Actor:** CIO
 - **Descripción:** El CIO asigna los recursos necesarios para iniciar un proyecto basado en una solicitud priorizada.
 - **Precondiciones:** La solicitud debe estar priorizada.
@@ -141,7 +139,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
   4. El sistema actualiza el estado y notifica al solicitante.
 - **Postcondiciones:** La solicitud pasa a ser un proyecto en ejecución.
 
-### 8. Modificar Recursos
+#### Modificar Recursos
 - **Actor:** CIO
 - **Descripción:** El CIO ajusta los recursos asignados a un proyecto en curso según las necesidades actuales.
 - **Precondiciones:** El proyecto está en ejecución.
@@ -151,7 +149,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
   3. Confirma los cambios.
 - **Postcondiciones:** Los recursos del proyecto son actualizados en el sistema.
 
-### 9. Visualizar Estado de la Cartera de Proyectos
+#### Visualizar Estado de la Cartera de Proyectos
 - **Actor:** Todos los usuarios
 - **Descripción:** Cualquier usuario puede consultar el estado general de la cartera de proyectos.
 - **Precondiciones:** El usuario está autenticado en el sistema.
@@ -160,7 +158,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
   2. El sistema muestra el estado global de todos los proyectos.
 - **Postcondiciones:** El usuario visualiza el estado general de la cartera de proyectos.
 
-### 10. Visualizar Estado de un Proyecto
+#### Visualizar Estado de un Proyecto
 - **Actor:** Todos los usuarios
 - **Descripción:** Los usuarios pueden consultar el estado específico de un proyecto.
 - **Precondiciones:** El proyecto debe estar registrado en la cartera de proyectos.
@@ -193,7 +191,7 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
 
 ### 2.4 Contrato de las operaciones
 
-#### 1. `crearSolicitud(solicitudData)`
+#### `crearSolicitud(solicitudData)`
 
 - **Responsabilidad:** Crear una nueva solicitud de TI en el sistema cuando el solicitante completa y envía el formulario.
 - **Precondiciones:**
@@ -204,7 +202,7 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El sistema notifica al promotor correspondiente.
 - **Efectos Colaterales:** La solicitud queda visible para el promotor asignado.
 
-#### 2. `aprobarSolicitud(solicitudId)`
+#### `aprobarSolicitud(solicitudId)`
 
 - **Responsabilidad:** Cambiar el estado de una solicitud a "Avalada" si el promotor decide aprobarla.
 - **Precondiciones:**
@@ -214,7 +212,7 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El solicitante recibe una notificación de que su solicitud ha sido aprobada.
 - **Efectos Colaterales:** La solicitud pasa a estar visible para los miembros de la OTP.
 
-#### 3. `rechazarSolicitud(solicitudId)`
+#### `rechazarSolicitud(solicitudId)`
 
 - **Responsabilidad:** Cambiar el estado de una solicitud a "Rechazada" si el promotor decide no avalarla.
 - **Precondiciones:**
@@ -224,7 +222,7 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El solicitante recibe una notificación del rechazo de su solicitud.
 - **Efectos Colaterales:** La solicitud ya no es accesible para la evaluación técnica o estratégica.
 
-#### 4. `evaluarTecnica(solicitudId, evaluacionData)`
+#### `evaluarTecnica(solicitudId, evaluacionData)`
 
 - **Responsabilidad:** Registrar la evaluación técnica de una solicitud, indicando la viabilidad técnica y los recursos necesarios.
 - **Precondiciones:**
@@ -234,7 +232,7 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El solicitante recibe una notificación sobre la finalización de la evaluación técnica.
 - **Efectos Colaterales:** La solicitud queda disponible para la evaluación estratégica.
 
-#### 5. `evaluarEstrategia(solicitudId, evaluacionData)`
+#### `evaluarEstrategia(solicitudId, evaluacionData)`
 
 - **Responsabilidad:** Registrar la evaluación estratégica de una solicitud, evaluando su alineación con los objetivos estratégicos de la universidad. Permitir al CIO cancelar la solicitud si no está alineada estratégicamente.
 - **Precondiciones:** La solicitud está en estado "pendiente de evaluación estratégica".
@@ -244,7 +242,7 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El solicitante es notificado del resultado de la evaluación estratégica o de la cancelación.
 - **Efectos Colaterales:** La solicitud se mueve al siguiente paso del proceso si la evaluación es completada positivamente.
 
-#### 6. `priorizarSolicitud(solicitudId, prioridad)`
+#### `priorizarSolicitud(solicitudId, prioridad)`
 
 - **Responsabilidad:** Asignar una prioridad a una solicitud evaluada técnica y estratégicamente.
 - **Precondiciones:**
@@ -254,7 +252,7 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El solicitante es notificado de la asignación de la prioridad.
 - **Efectos Colaterales:** La solicitud priorizada queda disponible para la asignación de recursos.
 
-#### 7. `asignarRecursos(solicitudId, recursosData)`
+#### `asignarRecursos(solicitudId, recursosData)`
 
 - **Responsabilidad:** Asignar los recursos necesarios para convertir una solicitud en un proyecto en ejecución.
 - **Precondiciones:**
@@ -264,7 +262,7 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El estado del proyecto es actualizado a "En ejecución" y el solicitante recibe una notificación.
 - **Efectos Colaterales:** El proyecto pasa a estar visible en el sistema de gestión de la cartera de proyectos.
 
-#### 8. `modificarRecursosProyecto(proyectoId, recursosData)`
+#### `modificarRecursosProyecto(proyectoId, recursosData)`
 
 - **Responsabilidad:** Ajustar los recursos asignados a un proyecto en ejecución según las necesidades actuales.
 - **Precondiciones:**
@@ -273,7 +271,7 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - Los recursos del proyecto se actualizan en el sistema.
 - **Efectos Colaterales:** Los cambios en recursos son reflejados en el sistema y accesibles para el CIO y otros usuarios relevantes.
 
-#### 9. `mostrarEstadoCarteraProyectos()`
+#### `mostrarEstadoCarteraProyectos()`
 
 - **Responsabilidad:** Permitir a los usuarios consultar el estado general de la cartera de proyectos.
 - **Precondiciones:** El usuario está autenticado en el sistema.
@@ -281,7 +279,7 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El sistema muestra la información actualizada de la cartera de proyectos.
 - **Efectos Colaterales:** No hay efectos colaterales, ya que se trata de una operación de consulta.
 
-#### 10. `mostrarEstadoProyecto(proyectoId)`
+#### `mostrarEstadoProyecto(proyectoId)`
 
 - **Responsabilidad:** Mostrar el estado y los detalles específicos de un proyecto en particular.
 - **Precondiciones:** El proyecto está registrado en la cartera de proyectos.
@@ -289,7 +287,7 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
   - El sistema muestra los detalles y el estado actual del proyecto seleccionado.
 - **Efectos Colaterales:** No hay efectos colaterales, ya que se trata de una operación de consulta.
 
-#### 11. `enviarNotificación(usuarioId, mensaje)`
+#### `enviarNotificación(usuarioId, mensaje)`
 
 - **Responsabilidad:** Enviar notificaciones a los usuarios sobre cambios de estado en sus solicitudes o proyectos.
 - **Precondiciones:** Un evento en el sistema requiere notificar al usuario (por ejemplo, cambio de estado de una solicitud o proyecto).
@@ -376,4 +374,4 @@ Aquí tienes la información de los servicios actualizada, utilizando el formato
 
 Para modelar los procesos de negocio hemos usado la herramienta de [Camunda Modeler](https://camunda.com/download/modeler/). Hemos realizado un diagrama BPMN: 
 
-<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/DiagramaBPMN.png" width="700" />
+<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/DiagramaBPMN.png" width="800" />
