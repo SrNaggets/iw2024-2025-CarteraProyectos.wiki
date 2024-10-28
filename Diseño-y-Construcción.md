@@ -372,18 +372,8 @@ Aquí tienes la información de los servicios actualizada, utilizando el formato
    * Validar las credenciales de los usuarios para garantizar el acceso seguro.
    * Gestionar el control de acceso en función de los roles de los usuarios (Interesado, Promotor, CIO, OTP) para limitar el acceso a funcionalidades específicas según los permisos de cada rol.
 
- 
+## 4. Procesos de Negocio
 
-Este desglose asegura que cada servicio tenga claras sus responsabilidades y casos de uso relacionados, lo que facilita el diseño modular y la implementación.
-## 4. Diseño de las Reglas de Negocio
-## 5. Procesos de Negocio
+Para modelar los procesos de negocio hemos usado la herramienta de [Camunda Modeler](https://camunda.com/download/modeler/). Hemos realizado un diagrama BPMN: 
 
-Para modelar los procesos de negocio hemos usado la herramienta de [Camunda Modeler](https://camunda.com/download/modeler/). Hemos realizado los siguientes diagramas BPMN para representar estos procesos: 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/DiagramaBPMN.png" width="700" />
