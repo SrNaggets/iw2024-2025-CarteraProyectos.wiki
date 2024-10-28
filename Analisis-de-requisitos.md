@@ -74,7 +74,7 @@ o porque haya superado su fecha límite.
 * Una solicitud necesita ser avalada por un promotor para proceder a su evaluación técnica y su evaluación estratégica. 
 * Una solicitud necesita tener su evaluación técnica y estratégica para poder proceder a su priorización.
 * Una solicitud solo puede ser avalada por el promotor indicado en dicha solicitud.
-* Para que una solicitud sea evaluada técnica o estratégicamente el único requisito es haber sido avalada.
+* Una solicitud necesita haber sido evaluada tecnicamente para proceder a su evaluación estratégica
 * Los únicos roles que pueden eliminar una solicitud son el promotor y el CIO.
 * Los únicos que pueden visualizar los detalles de una evaluación técnica o estratégica de una solicitud son el propio solicitante y el CIO.
 * El único rol que puede crear, eliminar y modificar un proyecto es el CIO.
