@@ -193,7 +193,133 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
 
 ### 2.4 Contrato de las operaciones
 
-Se ha realizado el contrato de las operaciones mas relevantes del sistemas: [Contratos](https://drive.google.com/file/d/1w9snHNTFLnUXJtbn_qjGegiBAoMSNlij/view?usp=sharing)
+#### 1. `crearSolicitud(solicitudData)`
+
+- **Responsabilidad:** Crear una nueva solicitud de TI en el sistema cuando el solicitante completa y envía el formulario.
+- **Precondiciones:**
+  - El solicitante está autenticado.
+  - Los datos del formulario están completos y correctos.
+- **Postcondiciones:**
+  - La solicitud se registra en el sistema con el estado "pendiente de avalación".
+  - El sistema notifica al promotor correspondiente.
+- **Efectos Colaterales:** La solicitud queda visible para el promotor asignado.
+
+---
+
+#### 2. `aprobarSolicitud(solicitudId)`
+
+- **Responsabilidad:** Cambiar el estado de una solicitud a "Avalada" si el promotor decide aprobarla.
+- **Precondiciones:**
+  - El promotor está autenticado y la solicitud está en estado "pendiente de avalación".
+- **Postcondiciones:**
+  - El estado de la solicitud cambia a "pendiente de evaluación técnica".
+  - El solicitante recibe una notificación de que su solicitud ha sido aprobada.
+- **Efectos Colaterales:** La solicitud pasa a estar visible para los miembros de la OTP.
+
+---
+
+#### 3. `rechazarSolicitud(solicitudId)`
+
+- **Responsabilidad:** Cambiar el estado de una solicitud a "Rechazada" si el promotor decide no avalarla.
+- **Precondiciones:**
+  - El promotor está autenticado y la solicitud está en estado "pendiente de avalación".
+- **Postcondiciones:**
+  - La solicitud se marca como "Rechazada".
+  - El solicitante recibe una notificación del rechazo de su solicitud.
+- **Efectos Colaterales:** La solicitud ya no es accesible para la evaluación técnica o estratégica.
+
+---
+
+#### 4. `evaluarTecnica(solicitudId, evaluacionData)`
+
+- **Responsabilidad:** Registrar la evaluación técnica de una solicitud, indicando la viabilidad técnica y los recursos necesarios.
+- **Precondiciones:**
+  - La solicitud ha sido aprobada por el promotor y está en estado "pendiente de evaluación técnica".
+- **Postcondiciones:**
+  - La evaluación técnica se guarda en el sistema y la solicitud se actualiza a "evaluación técnica completada".
+  - El solicitante recibe una notificación sobre la finalización de la evaluación técnica.
+- **Efectos Colaterales:** La solicitud queda disponible para la evaluación estratégica.
+
+---
+
+#### 5. `evaluarEstrategia(solicitudId, evaluacionData)`
+
+- **Responsabilidad:** Registrar la evaluación estratégica de una solicitud, evaluando su alineación con los objetivos estratégicos de la universidad. Permitir al CIO cancelar la solicitud si no está alineada estratégicamente.
+- **Precondiciones:** La solicitud está en estado "pendiente de evaluación estratégica".
+- **Postcondiciones:**
+  - Si la solicitud no está alineada, se marca como "Cancelada" y el solicitante es notificado.
+  - Si la solicitud está alineada, la evaluación se guarda y la solicitud se actualiza a "evaluación estratégica completada".
+  - El solicitante es notificado del resultado de la evaluación estratégica o de la cancelación.
+- **Efectos Colaterales:** La solicitud se mueve al siguiente paso del proceso si la evaluación es completada positivamente.
+
+---
+
+#### 6. `priorizarSolicitud(solicitudId, prioridad)`
+
+- **Responsabilidad:** Asignar una prioridad a una solicitud evaluada técnica y estratégicamente.
+- **Precondiciones:**
+  - La solicitud ha completado las evaluaciones técnica y estratégica y está en estado "pendiente de priorización".
+- **Postcondiciones:**
+  - La prioridad se registra en el sistema.
+  - El solicitante es notificado de la asignación de la prioridad.
+- **Efectos Colaterales:** La solicitud priorizada queda disponible para la asignación de recursos.
+
+---
+
+#### 7. `asignarRecursos(solicitudId, recursosData)`
+
+- **Responsabilidad:** Asignar los recursos necesarios para convertir una solicitud en un proyecto en ejecución.
+- **Precondiciones:**
+  - La solicitud ha sido priorizada y está lista para iniciar el proyecto.
+- **Postcondiciones:**
+  - La solicitud se convierte en un proyecto en ejecución.
+  - El estado del proyecto es actualizado a "En ejecución" y el solicitante recibe una notificación.
+- **Efectos Colaterales:** El proyecto pasa a estar visible en el sistema de gestión de la cartera de proyectos.
+
+---
+
+#### 8. `modificarRecursosProyecto(proyectoId, recursosData)`
+
+- **Responsabilidad:** Ajustar los recursos asignados a un proyecto en ejecución según las necesidades actuales.
+- **Precondiciones:**
+  - El proyecto está en ejecución.
+- **Postcondiciones:**
+  - Los recursos del proyecto se actualizan en el sistema.
+- **Efectos Colaterales:** Los cambios en recursos son reflejados en el sistema y accesibles para el CIO y otros usuarios relevantes.
+
+---
+
+#### 9. `mostrarEstadoCarteraProyectos()`
+
+- **Responsabilidad:** Permitir a los usuarios consultar el estado general de la cartera de proyectos.
+- **Precondiciones:** El usuario está autenticado en el sistema.
+- **Postcondiciones:**
+  - El sistema muestra la información actualizada de la cartera de proyectos.
+- **Efectos Colaterales:** No hay efectos colaterales, ya que se trata de una operación de consulta.
+
+---
+
+#### 10. `mostrarEstadoProyecto(proyectoId)`
+
+- **Responsabilidad:** Mostrar el estado y los detalles específicos de un proyecto en particular.
+- **Precondiciones:** El proyecto está registrado en la cartera de proyectos.
+- **Postcondiciones:**
+  - El sistema muestra los detalles y el estado actual del proyecto seleccionado.
+- **Efectos Colaterales:** No hay efectos colaterales, ya que se trata de una operación de consulta.
+
+---
+
+#### 11. `enviarNotificación(usuarioId, mensaje)`
+
+- **Responsabilidad:** Enviar notificaciones a los usuarios sobre cambios de estado en sus solicitudes o proyectos.
+- **Precondiciones:** Un evento en el sistema requiere notificar al usuario (por ejemplo, cambio de estado de una solicitud o proyecto).
+- **Postcondiciones:**
+  - El usuario recibe una notificación con el mensaje correspondiente.
+- **Efectos Colaterales:** Mejora la comunicación entre el sistema y los usuarios, manteniéndolos informados.
+
+
+***
+
 
 ### 2.5 Modelo lógico de la base de datos
 Para la base de datos, vamos a usar una BD relacional. En nuestro caso haremos uso de mySQL, pues el problema planteado puede resumirse básicamente en realizar un programa de gestión administrativa, cosa que, para obtener una mayor claridad y orden de los datos, será mejor el uso de un modelo relacional
