@@ -60,7 +60,116 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 
 * Los casos de uso son:
 
+Aquí tienes los casos de uso formateados para que puedas pegarlos en la wiki de GitHub y se visualicen correctamente:
 
+---
+
+## Casos de Uso
+
+### 1. Hacer Solicitud
+- **Actor:** Solicitante
+- **Descripción:** El solicitante completa y envía un formulario de solicitud para un nuevo proyecto de TI.
+- **Precondiciones:** El solicitante está autenticado en el sistema.
+- **Flujo principal:**
+  1. El solicitante accede a la opción "Hacer Solicitud".
+  2. Completa los campos requeridos (nombre, descripción, fecha de presentación, etc.).
+  3. Selecciona al promotor correspondiente para avalar la solicitud.
+  4. Envia la solicitud.
+  5. El sistema confirma que la solicitud ha sido enviada y muestra el estado “pendiente de avalación”.
+- **Postcondiciones:** La solicitud se registra y queda pendiente de avalación por el promotor.
+
+### 2. Avalar Solicitud
+- **Actor:** Promotor
+- **Descripción:** El promotor visualiza las solicitudes en las que ha sido asignado y decide si avalar o rechazar la solicitud.
+- **Precondiciones:** El promotor está autenticado y tiene solicitudes pendientes de avalar.
+- **Flujo principal:**
+  1. El promotor accede a la lista de solicitudes asignadas a él.
+  2. Revisa los detalles de cada solicitud.
+  3. Selecciona “Avalar” o “Rechazar” según su criterio.
+  4. Si avala, la solicitud pasa al estado “pendiente de evaluación técnica”; si rechaza, el solicitante es notificado.
+- **Postcondiciones:** La solicitud es avalada o rechazada, y el solicitante recibe una notificación del cambio de estado.
+
+### 3. Evaluación Técnica y Requisitos
+- **Actor:** Miembro de la OTP
+- **Descripción:** El miembro de la OTP realiza la evaluación técnica de las solicitudes en estado "pendiente de evaluación técnica".
+- **Precondiciones:** La solicitud ha sido avalada por el promotor.
+- **Flujo principal:**
+  1. El miembro de la OTP visualiza las solicitudes en estado “pendiente de evaluación técnica”.
+  2. Selecciona una solicitud para evaluar.
+  3. Completa la evaluación técnica indicando la idoneidad técnica y los recursos humanos y económicos necesarios.
+  4. El sistema guarda la evaluación técnica y actualiza el estado a "evaluación técnica completada".
+- **Postcondiciones:** La evaluación técnica es registrada, y el solicitante es notificado.
+
+### 4. Evaluación Estratégica
+- **Actor:** CIO
+- **Descripción:** El CIO evalúa estratégicamente las solicitudes para determinar su alineación con los objetivos de la universidad.
+- **Precondiciones:** La solicitud ha sido avalada por el promotor.
+- **Flujo principal:**
+  1. El CIO visualiza las solicitudes en estado “pendiente de evaluación estratégica”.
+  2. Selecciona una solicitud para evaluar.
+  3. Completa la evaluación estratégica en función de la alineación con los objetivos de la universidad.
+  4. El sistema guarda la evaluación y cambia el estado de la solicitud a "evaluación estratégica completada".
+- **Postcondiciones:** La evaluación estratégica es registrada, y el solicitante recibe una notificación del cambio de estado.
+
+### 5. Cancelar Proyecto
+- **Actor:** CIO
+- **Descripción:** El CIO cancela un proyecto en curso si no cumple con los objetivos o ha superado su fecha límite.
+- **Precondiciones:** El proyecto está en curso.
+- **Flujo principal:**
+  1. El CIO selecciona un proyecto en curso.
+  2. Accede a la opción “Cancelar Proyecto”.
+  3. Confirma la cancelación.
+  4. El sistema actualiza el estado a “cancelado” y notifica al solicitante.
+- **Postcondiciones:** El proyecto es cancelado y el solicitante recibe una notificación.
+
+### 6. Priorizar Solicitudes
+- **Actor:** CIO
+- **Descripción:** El CIO prioriza las solicitudes en estado "pendiente de priorización".
+- **Precondiciones:** Las solicitudes deben haber completado la evaluación técnica y estratégica.
+- **Flujo principal:**
+  1. El CIO visualiza las solicitudes en estado “pendiente de priorización”.
+  2. Determina la prioridad en función de la oportunidad estratégica y recursos disponibles.
+  3. Registra la prioridad y confirma la acción.
+- **Postcondiciones:** Las solicitudes son priorizadas y notificadas al solicitante.
+
+### 7. Asignar Recursos (Iniciar Proyecto)
+- **Actor:** CIO
+- **Descripción:** El CIO asigna los recursos necesarios para iniciar un proyecto basado en una solicitud priorizada.
+- **Precondiciones:** La solicitud debe estar priorizada.
+- **Flujo principal:**
+  1. El CIO selecciona una solicitud priorizada.
+  2. Asigna los recursos humanos y económicos requeridos.
+  3. La solicitud se convierte en un proyecto en ejecución.
+  4. El sistema actualiza el estado y notifica al solicitante.
+- **Postcondiciones:** La solicitud pasa a ser un proyecto en ejecución.
+
+### 8. Modificar Recursos
+- **Actor:** CIO
+- **Descripción:** El CIO ajusta los recursos asignados a un proyecto en curso según las necesidades actuales.
+- **Precondiciones:** El proyecto está en ejecución.
+- **Flujo principal:**
+  1. El CIO selecciona un proyecto en ejecución.
+  2. Modifica los recursos humanos y económicos asignados.
+  3. Confirma los cambios.
+- **Postcondiciones:** Los recursos del proyecto son actualizados en el sistema.
+
+### 9. Visualizar Estado de la Cartera de Proyectos
+- **Actor:** Todos los usuarios
+- **Descripción:** Cualquier usuario puede consultar el estado general de la cartera de proyectos.
+- **Precondiciones:** El usuario está autenticado en el sistema.
+- **Flujo principal:**
+  1. El usuario accede a la opción “Visualizar Cartera de Proyectos”.
+  2. El sistema muestra el estado global de todos los proyectos.
+- **Postcondiciones:** El usuario visualiza el estado general de la cartera de proyectos.
+
+### 10. Visualizar Estado de un Proyecto
+- **Actor:** Todos los usuarios
+- **Descripción:** Los usuarios pueden consultar el estado específico de un proyecto.
+- **Precondiciones:** El proyecto debe estar registrado en la cartera de proyectos.
+- **Flujo principal:**
+  1. El usuario selecciona un proyecto de la cartera.
+  2. El sistema muestra los detalles y el estado actual del proyecto.
+- **Postcondiciones:** El usuario visualiza el estado del proyecto seleccionado. 
 
 ***
 
