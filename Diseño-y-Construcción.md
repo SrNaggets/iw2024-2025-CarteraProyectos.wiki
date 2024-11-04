@@ -300,8 +300,9 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
 
 
 ### 2.5 Modelo lógico de la base de datos
-Para la base de datos, vamos a usar una BD relacional. En nuestro caso haremos uso de mySQL, pues el problema planteado puede resumirse básicamente en realizar un programa de gestión administrativa, cosa que, para obtener una mayor claridad y orden de los datos, será mejor el uso de un modelo relacional
+Para la base de datos, vamos a usar una BD relacional. En nuestro caso haremos uso de mySQL, pues el problema planteado puede resumirse básicamente en realizar un programa de gestión administrativa, cosa que, para obtener una mayor claridad y orden de los datos, será mejor el uso de un modelo relacional:
 
+<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/BD.png" width="800" />
 ***
 
 ## 3. Componentes de Acción (Servicios)
