@@ -31,7 +31,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 
 * Nivel 0 : Diagrama de Contexto 
 
-<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/C4%20-%20Nivel%200.png" width="400" /> 
+<img src="https://github.com/user-attachments/assets/1c06aebb-a208-4842-817a-dcfb2e9bb817" width="400"> 
 
 
 * Nivel 2 : Diagrama de Contenedores 
