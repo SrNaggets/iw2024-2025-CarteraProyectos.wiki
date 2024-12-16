@@ -36,16 +36,16 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 
 * Nivel 2 : Diagrama de Contenedores 
 
-<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/C4-%20Nivel%202.png" width="800" />
+<img src="https://github.com/user-attachments/assets/b6e811c6-0228-41ea-a8db-8fae6c76a762" width="800" />
 
 * Nivel 3 : Componentes Front-End 
 
-<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/C4%20-%20Nivel%203%20Front-End.png" width="500" />
+<img src="https://github.com/user-attachments/assets/e9c71414-6a0a-494d-b8b5-1a74b534f073" width="500" />
 
 
 * Nivel 3 : Componentes Back-End (Servicios)
 
-<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/C4%20-%20Nivel%203%20Back%20-%20End.png" width="600" />
+<img src="https://github.com/user-attachments/assets/6864bba3-6aa3-4e70-ae39-1e25086254ac" width="600" />
 
 ***
 
@@ -54,7 +54,7 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 
 *  La historias de usuario son:
 
-<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/Historias%20de%20Usuario.png" width="700" />
+<img src="https://github.com/user-attachments/assets/5250af23-bf67-4cb2-9415-83ad71dafa70" width="700" />
 
 ***
 
@@ -171,21 +171,20 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 
 ### 2.2 Diagrama de clases
 
-![Diagrama Conceptual](https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/Diagrama_UML.png)
-
+![Diagrama Conceptual](https://github.com/user-attachments/assets/3cb312ac-31c6-40fe-82d1-d888e6186a32)
 ### 2.3 Diagramas de secuencia
 
 Para hacer los diagramas de secuencia hemos usado la herramienta  [PlantText](https://www.planttext.com/). 
 Hemos realizado solo los diagramas de alguno de los casos de uso mas significativos para no hacer de cada uno. 
 
 * Diagrama Avalar Solicitud
-<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/DiagramaSecuencia_AvalarSolicitud.png" width="500" /> 
+<img src="https://github.com/user-attachments/assets/7f65121b-8344-4fc3-a36f-2a3fbd982056" width="500" /> 
 
 * Diagrama Evaluacion Estratégica
-<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/DiagramaSecuencia_EvaluacionEstrategica.png" width="500" /> 
+<img src="https://github.com/user-attachments/assets/ebf8ce15-cc6b-482b-85ac-6432f123a4fc" width="500" /> 
 
 * Diagrama Asignar Recursos
-<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/DiagramaSecuencia_AsignarRecursos.png" width="500" /> 
+<img src="https://github.com/user-attachments/assets/d7ad0d3d-4a62-43c3-bbfc-db50711dd6d9" width="500" /> 
 
 ***
 
@@ -302,7 +301,7 @@ Hemos realizado solo los diagramas de alguno de los casos de uso mas significati
 ### 2.5 Modelo lógico de la base de datos
 Para la base de datos, vamos a usar una BD relacional. En nuestro caso haremos uso de mySQL, pues el problema planteado puede resumirse básicamente en realizar un programa de gestión administrativa, cosa que, para obtener una mayor claridad y orden de los datos, será mejor el uso de un modelo relacional:
 
-<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/BD.png" width="800" />
+<img src="https://github.com/user-attachments/assets/ad040ad0-6e0d-4402-9107-672bbb0512ba" width="800" />
 ***
 
 ## 3. Componentes de Acción (Servicios)
@@ -375,4 +374,4 @@ Aquí tienes la información de los servicios actualizada, utilizando el formato
 
 Para modelar los procesos de negocio hemos usado la herramienta de [Camunda Modeler](https://camunda.com/download/modeler/). Hemos realizado un diagrama BPMN: 
 
-<img src="https://github.com/SrNaggets/iw2024-2025-CarteraProyectos/blob/main/DiagramaBPMN.png" width="800" />
+<img src="https://github.com/user-attachments/assets/81a6e751-cc7a-4848-89be-1c64832bc9ba" width="800" />
