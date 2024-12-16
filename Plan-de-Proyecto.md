@@ -6,9 +6,9 @@
 
 * ### 2. Roles
 
-  Mario  -> Product Owner, Scrum Master, analista, arquitecto software y apoyo programación back-end.  
-  Rafael -> Equipo Scrum, programador back-end, tester y administrador de sistemas.   
-  Diego  -> Equipo Scrum, programador front-end, diseñador de interfaz de usuario.
+  Mario  -> Scrum Master, analista, arquitecto software y administrador de sistemas.  
+  Rafael -> Equipo Scrum, programador back-end y tester.   
+  Diego  -> Equipo Scrum, programador front-end y diseñador de interfaz de usuario.
 
 
 ***
@@ -20,9 +20,8 @@
 
 * ### 4. Cuándo algo está hecho
 
-  Algo está hecho cuando cumple los siguientes apartados:  
-  - Después de ser revisado se pone ese issue en la categoria Done en el Board del hito que corresponde. 
-  - Ha sido revisado por el Product Owner para comprobar que cumple los requisitos asignados a ese issue.
+  Algo está hecho cuando después de ser revisado por el Scrum Master se pone ese issue en la categoría Done en el Board del hito que corresponde, para ello el Scrum Master debe verificar que la tarea realizada satisface los requisitos establecidos. 
+ 
 
 * ### 5. Roadmap
 
