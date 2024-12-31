@@ -10,7 +10,7 @@ A continuación detallamos algunas consideraciones tomadas a la hora de configur
 
 ### 2.1) Aplicación Web
 
-- Hemos usado Java 17.
+- Hemos usado Java 19.
 - Hemos elegido un plan de tarifa para Linux pues es más eficiente para ejecutar aplicaciones Java y tiende a ser más económico que Windows en Azure.
 
 ### 2.2) Base de Datos
