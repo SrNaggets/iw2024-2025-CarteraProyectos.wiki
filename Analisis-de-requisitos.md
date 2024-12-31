@@ -84,6 +84,7 @@ o porque haya superado su fecha límite.
 * Todos los usuarios deben poder visualizar el estado de la cartera de proyectos.
 * Los usuarios mediante el mecanismo de autenticación solo deben ser capaces de acceder a las funcionalidades de su rol.
 * El CIO debe realizar la priorización de los proyectos en base a la oportunidad estratégica, la idoneidad técnica y los recursos (humanos y económicos) disponibles.
+* Los promotores son seleccionados de la lista actual de promotores de la UCA.
 
 ### 3.3 De Tecnología
 
