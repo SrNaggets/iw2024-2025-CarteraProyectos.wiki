@@ -83,6 +83,18 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
   4. Si avala, la solicitud pasa al estado “pendiente de evaluación técnica”; si rechaza, el solicitante es notificado.
 - **Postcondiciones:** La solicitud es avalada o rechazada, y el solicitante recibe una notificación del cambio de estado.
 
+
+### Obtener el listado de potenciales promotores
+
+- **Actor**: Solicitantes  
+- **Descripción**: El solicitante puede consultar de forma dinámica un listado actualizado de los promotores disponibles para avalar solicitudes de proyectos.  
+- **Precondiciones**: El solicitante está autenticado en el sistema.  
+- **Flujo principal**:  
+  i. El solicitante accede a la opción “Obtener listado de promotores”.  
+  ii. El sistema muestra un listado con los nombres, departamentos y áreas de especialización de los promotores habilitados.  
+- **Postcondiciones**: El solicitante visualiza el listado actualizado de promotores disponibles para avalar solicitudes.  
+
+
 #### Evaluación Técnica y Requisitos
 - **Actor:** Miembro de la OTP
 - **Descripción:** El miembro de la OTP realiza la evaluación técnica de las solicitudes en estado "pendiente de evaluación técnica".
@@ -315,11 +327,13 @@ Aquí tienes la información de los servicios actualizada, utilizando el formato
    * **Hacer Solicitud:** Crear nuevas solicitudes de proyectos TI.
    * **Avalar Solicitud:** Permitir que un promotor apruebe o rechace una solicitud.
    * **Modificar Estado de Solicitud / Proyecto:** Actualizar el estado de las solicitudes o proyectos según el flujo de trabajo.
+   * **Obtener el listado de potenciales promotores** Permitir que el solicitante visualice la lista de promotores actual
 * **Responsabilidades:**
    * Permitir a los solicitantes presentar solicitudes de proyectos TI.
    * Gestionar la eliminación de solicitudes que no cumplan los criterios de avalación.
    * Actualizar el estado de las solicitudes y proyectos (e.g., "pendiente de avalación", "pendiente de evaluación técnica").
    * Registrar y gestionar el aval o rechazo de solicitudes por parte de los promotores.
+   * Facilitar la visualización de los promotores actuales
 
 ### 3.2 Servicio de Notificaciones
 * **Casos de Uso Relacionados:**
