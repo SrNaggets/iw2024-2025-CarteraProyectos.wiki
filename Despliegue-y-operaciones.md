@@ -12,5 +12,6 @@ A continuación detallamos algunas consideraciones tomadas a la hora de configur
 
 - Hemos usado Java 19.
 - Hemos elegido un plan de tarifa para Linux pues es más eficiente para ejecutar aplicaciones Java y tiende a ser más económico que Windows en Azure.
+- Hemos elegido una maquina con 2 vCPU en lugar de 1 que suele ser el plan básico para poder tolerar más la carga de solicitudes concurrentes y así reducir el tiempo de respuesta.
 
 ### 2.2) Base de Datos
