@@ -68,6 +68,8 @@ o porque haya superado su fecha límite.
    - El sistema autentica a los usuarios al sistema según sus roles (solicitantes, promotores, evaluadores, CIO).
 * Enviar notificación
    - El sistema notifica a los solicitantes de los cambios de estado de sus proyectos y solicitudes.
+* Mostrar promotores
+   - El sistema obtendrá de forma dinámica el listado de potenciales promotores.
 
 ### 3.2 Reglas de negocio
 
