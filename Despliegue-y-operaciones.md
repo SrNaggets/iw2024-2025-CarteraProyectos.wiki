@@ -23,5 +23,5 @@ A continuación detallamos algunas consideraciones tomadas a la hora de configur
 
 ## 3) Uso Github Actions
 
-- Hemos usado Guthub Actions para insertar contenido en la aplicación siempre que se realicen cambios de código en el repositorio del proyecto. Para esto GitHub Actions usará automáticamente las credenciales necesarias para acceder al App Service.
+- Hemos usado Guthub Actions para insertar contenido en la aplicación siempre que se realicen cambios de código en el repositorio del proyecto. Para esto GitHub Actions usará secretos de Github para acceder al App Service. El archivo del workflow se encuentra en github/workflows
 
