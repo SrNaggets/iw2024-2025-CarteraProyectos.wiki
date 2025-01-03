@@ -107,7 +107,6 @@ Aquí están los que hemos considerado que son mas relevantes para nuestro siste
 * **Rendimiento**: El tiempo de respuesta no debe superar los 2 segundos para mostrar laas solicitudes, proyectos, etc...
 * **Escalabilidad**: El sistema debe ser capaz de soportar múltiples usuarios simultáneamente, sin degradar el rendimiento, dado que varios usuarios pueden acceder al sistema a la vez.
 * **Seguridad**: El sistema debe incluir autenticación y autorización de usuarios para que cada rol pueda acceder solo a sus respectivas funciones.
-* **Compatibilidad**: El sistema debe ser accesible desde navegadores web y dispositivos móviles.
 * **Usabilidad**: La web debe ser sencilla de usar, intuitiva y de fácil aprendizaje para garantizar una experiencia cómoda a los usuarios.
 * **Accesibilidad**: La web debe ser accesible para usuarios como capacidades limitadas.
 
