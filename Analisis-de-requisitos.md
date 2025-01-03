@@ -62,8 +62,6 @@ o porque haya superado su fecha límite.
    - El sistema registra la evaluación estratégica realizada por el CIO para una solicitud basada en la alineación con los objetivos estratégicos de la universidad.
 * Mostrar evaluación estratégica
    - El sistema muestra los datos de la evaluación estratégica del CIO para que pueda ser visualizada por el CIO o el solicitante.
-* Mostrar cartera de proyectos 
-   - El sistema muestra a los usuarios el estado global de la cartera de proyectos.
 * Autenticar usuarios 
    - El sistema autentica a los usuarios al sistema según sus roles (solicitantes, promotores, evaluadores, CIO).
 * Enviar notificación
