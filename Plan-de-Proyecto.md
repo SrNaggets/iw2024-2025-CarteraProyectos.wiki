@@ -34,4 +34,7 @@
 * Hito 5: Servicio de Gestión de Proyectos. 
 * Hito 6: Evaluación y despliegue. 
 
+* ### 6. Selección de Herramientas
+
+Hemos usado Github, para la comunicación grupo de Whatsapp y para las reuniones Discord.
 
