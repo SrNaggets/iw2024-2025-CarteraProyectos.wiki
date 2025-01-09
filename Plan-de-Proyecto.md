@@ -1,3 +1,7 @@
+Hemos elaborado una presentación que teníamos pensado exponer en la defensa, pero al no haber necesidad la dejamos aquí: 
+https://docs.google.com/presentation/d/1busn9zr5p-qdAKQ6Hgt_eJGbi69mxj0lpZqgBVy701A/edit?usp=sharing
+
+
 * ### 1.  Integrantes
 
   Mario Martínez Domínguez  
