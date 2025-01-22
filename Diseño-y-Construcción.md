@@ -47,6 +47,9 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 
 <img src="https://github.com/user-attachments/assets/6864bba3-6aa3-4e70-ae39-1e25086254ac" width="600" />
 
+* Nivel 4 : Hemos usado la herramienta https://www.chatdiagram.com/ para crear los diagramas UML de los componentes del sistema
+
+
 ***
 
 ## 2. Diseño de Bajo nivel
