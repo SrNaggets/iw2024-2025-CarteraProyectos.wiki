@@ -132,3 +132,6 @@ Hemos usado la herramienta de modelado Draw.io para hacer el modelado usando UML
 
 Hemos realizado algunos bocetos (wireframes) para ir plasmando como podría lucir la app web:
 
+- Pantalla Bienvenida. 
+
+<img src="https://github.com/user-attachments/assets/106bd1c2-5f54-4057-bc9e-a8b6139bef49" width="800" />
