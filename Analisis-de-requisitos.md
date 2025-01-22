@@ -132,6 +132,21 @@ Hemos usado la herramienta de modelado Draw.io para hacer el modelado usando UML
 
 Hemos realizado algunos bocetos (wireframes) para ir plasmando como podría lucir la app web:
 
-- Pantalla Bienvenida. 
+- Pantalla bienvenida. 
 
 <img src="https://github.com/user-attachments/assets/106bd1c2-5f54-4057-bc9e-a8b6139bef49" width="600" />
+
+- Pantalla login.
+
+<img src="https://github.com/user-attachments/assets/bb2596db-5430-40b4-bccc-4cd1ec0b8cde" width="600" />
+
+- Pantallas del formulario de la solicitud.
+
+<img src="https://github.com/user-attachments/assets/d0bb5a5d-47ee-40dd-8a89-ab1bc86b5af8" width="600" />
+<img src="https://github.com/user-attachments/assets/cf9d2fc7-6c6c-46fa-b7bf-14721b98bd9f" width="600" />
+<img src="https://github.com/user-attachments/assets/bb4fc250-f656-4131-a866-24f0aac0257c" width="600" />
+
+- Pantalla de Evaluación Técnica.
+
+<img src="https://github.com/user-attachments/assets/480874af-d381-4a88-93a3-edd9fe0cd7cc" width="600" />
+
