@@ -22,9 +22,13 @@ La capa de negocio manejará toda la lógica relacionada con las reglas del sist
 La capa de datos será responsable de interactuar con las bases de datos y otros sistemas de almacenamiento. En este proyecto, gestionará los usuarios, solicitudes, evaluaciones y proyectos. Utilizando APIs específicas (como JDBC para SQL), se encargará de: 
   - Consultar y almacenar la información de los proyectos. 
   - Transformar objetos del dominio en representaciones que puedan ser almacenadas en formato SQL. 
-  - Esta capa garantizará que la información se mantenga consistente y accesible para las demás capas del sistema. 
+  - Esta capa garantizará que la información se mantenga consistente y accesible para las demás capas del sistema.  
+ 
+### 1.2 Diagrama de la Arquitectura Física  
 
-### 1.2 Representación de la arquitectura
+<img src="https://github.com/user-attachments/assets/f7a19386-dbc6-4294-9cdc-b326d6bd033e" width="800"> 
+
+### 1.3 Representación de la arquitectura
 
 Para representar nuestra arquitectura software hemos usado la herramienta  [Structurizr](https://structurizr.com/). 
 Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar tanta información parecida cuando los niveles inferiores como el 3 y el 4 se ven mejor en el diseño a bajo nivel.
