@@ -143,8 +143,10 @@ Hemos realizado algunos bocetos (wireframes) para ir plasmando como podría luci
 - Pantallas del formulario de la solicitud.
 
 <img src="https://github.com/user-attachments/assets/d0bb5a5d-47ee-40dd-8a89-ab1bc86b5af8" width="600" />
+  
 <img src="https://github.com/user-attachments/assets/cf9d2fc7-6c6c-46fa-b7bf-14721b98bd9f" width="600" />
-<img src="https://github.com/user-attachments/assets/bb4fc250-f656-4131-a866-24f0aac0257c" width="600" />
+  
+<img src="https://github.com/user-attachments/assets/bb4fc250-f656-4131-a866-24f0aac0257c" width="600" />  
 
 - Pantalla de Evaluación Técnica.
 
