@@ -47,7 +47,21 @@ Hemos hecho solo los diagramas de los niveles superiores de C4 para no aportar t
 
 <img src="https://github.com/user-attachments/assets/6864bba3-6aa3-4e70-ae39-1e25086254ac" width="600" />
 
-* Nivel 4 : Hemos usado la herramienta https://www.chatdiagram.com/ para crear los diagramas UML de los componentes del sistema
+* Nivel 4 : Hemos usado la herramienta https://www.chatdiagram.com/ para crear los diagramas UML de los componentes del sistema.
+
+<img src="https://github.com/user-attachments/assets/942f14d5-dac9-4712-bbf3-1f3573dde43b" width="600" />
+
+<img src="https://github.com/user-attachments/assets/7f8c52e4-a58c-46f8-8251-65fe1dc8501d" width="600" />
+
+<img src="https://github.com/user-attachments/assets/2939c7e7-645c-4267-964d-b0bea49d2d37" width="600" />
+
+<img src="https://github.com/user-attachments/assets/857d21bd-b4ad-47cd-a58a-dc5dfdc6dd3e" width="600" />
+
+<img src="https://github.com/user-attachments/assets/d0aff561-952a-46bd-a6a8-b67948a78fb5" width="600" />
+
+<img src="https://github.com/user-attachments/assets/2637438a-e3ef-44ca-8cd1-1bf517dbf76f" width="600" />
+
+<img src="https://github.com/user-attachments/assets/f2b00ca9-160a-4aef-8597-6479e12376a8" width="600" />
 
 
 ***
