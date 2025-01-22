@@ -134,4 +134,4 @@ Hemos realizado algunos bocetos (wireframes) para ir plasmando como podría luci
 
 - Pantalla Bienvenida. 
 
-<img src="https://github.com/user-attachments/assets/106bd1c2-5f54-4057-bc9e-a8b6139bef49" width="800" />
+<img src="https://github.com/user-attachments/assets/106bd1c2-5f54-4057-bc9e-a8b6139bef49" width="600" />
