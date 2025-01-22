@@ -130,7 +130,7 @@ Hemos usado la herramienta de modelado Draw.io para hacer el modelado usando UML
 
 ## 7. Bocetos de las pantallas principales
 
-Hemos realizado algunos bocetos (wireframes) para ir plasmando como podría lucir la app web:
+Hemos realizado algunos bocetos (wireframes) con la herramienta Balsamiq para ir plasmando como podría lucir la app web:
 
 - Pantalla bienvenida. 
 
