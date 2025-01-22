@@ -127,3 +127,8 @@ Para definir los requisitos hemos usado distintas herramientas para tener distin
 ## 6. Técnica modelado requisitos usada
 
 Hemos usado la herramienta de modelado Draw.io para hacer el modelado usando UML. 
+
+## 7. Bocetos de las pantallas principales
+
+Hemos realizado algunos bocetos (wireframes) para ir plasmando como podría lucir la app web:
+
